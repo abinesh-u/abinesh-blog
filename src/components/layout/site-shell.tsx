@@ -73,48 +73,44 @@ export function SiteShell({ children }: { children: ReactNode }) {
 
 function Header() {
   return (
-    <header className="sticky top-0 z-40 backdrop-blur-md bg-background/85">
-      <div className="mx-auto max-w-7xl px-6 lg:px-10 h-16 flex items-center justify-between">
-        <Link to="/" className="flex items-center gap-3 group shrink-0">
+    <header className="sticky top-0 z-40 flex justify-center pt-4 px-4">
+      <div className="flex items-center gap-6 rounded-full backdrop-blur-xl bg-background/60 border border-hairline shadow-sm px-6 h-12">
+        <Link to="/" className="flex items-center gap-2.5 group shrink-0">
           <img
             src="/assets/common/logo.svg"
             alt="Abinesh U Logo"
-            className="h-7 w-auto object-contain dark:invert"
+            className="h-5 w-auto object-contain dark:invert"
           />
           <img
             src="/assets/common/wordmark.svg"
             alt="Abinesh U"
-            className="h-4 w-auto object-contain dark:invert"
+            className="h-3 w-auto object-contain dark:invert hidden sm:block"
           />
         </Link>
-        <nav className="hidden md:flex items-center gap-6">
-          {nav.map((n, i) => (
+        <div className="hidden md:block w-px h-5 bg-hairline" />
+        <nav className="hidden md:flex items-center gap-1">
+          {nav.map((n) => (
             <Link
               key={n.to}
               to={n.to}
-              className="group relative flex items-baseline gap-1.5 text-sm text-muted-foreground hover:text-foreground transition-colors px-1 py-2 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring rounded-sm"
+              className="group relative text-[13px] text-muted-foreground hover:text-foreground transition-colors px-3 py-1.5 rounded-full hover:bg-secondary/60 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
               activeProps={{
                 className:
-                  "group relative flex items-baseline gap-1.5 text-sm text-foreground px-1 py-2 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring rounded-sm",
+                  "group relative text-[13px] text-foreground font-medium px-3 py-1.5 rounded-full bg-secondary/50 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring",
               }}
               activeOptions={{ exact: n.to === "/" }}
             >
-              <span className="font-mono text-[10px] tabular-nums text-muted-foreground/70 group-hover:text-muted-foreground/45 transition-colors duration-300">
-                {String(i + 1).padStart(2, "0")}
-              </span>
-              <span className="relative pb-0.5">
-                {n.label}
-                <span className="absolute bottom-0 left-0 w-full h-[1px] bg-foreground scale-x-0 group-hover:scale-x-100 transition-transform origin-center duration-300 ease-expo" />
-              </span>
+              {n.label}
             </Link>
           ))}
         </nav>
+        <div className="hidden md:block w-px h-5 bg-hairline" />
         <Link
           to="/contact"
-          className="group hidden md:inline-flex items-center gap-1.5 text-xs font-mono uppercase tracking-widest border border-foreground px-4 py-2 hover:bg-foreground hover:text-background transition-all duration-300 ease-expo focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
+          className="group hidden md:inline-flex items-center gap-1.5 text-[11px] font-mono uppercase tracking-widest bg-foreground text-background rounded-full px-4 py-1.5 hover:opacity-90 active:scale-[0.98] transition-all duration-300 ease-expo focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
         >
-          <span>Get in touch</span>
-          <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1">→</span>
+          <span>Contact</span>
+          <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-0.5">→</span>
         </Link>
       </div>
     </header>

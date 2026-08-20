@@ -1,57 +1,84 @@
-# Abinesh U — Designing Intelligent Systems
+# abinesh.blog
 
-The canonical personal authority platform and technical architecture catalog for **Abinesh U** (AI Systems Engineer). Built using **React**, **TanStack Start (SSR)**, **TypeScript**, and **Vite** with a premium, documentation-first monochrome aesthetic.
+Personal site and technical writing platform for Abinesh U — AI systems engineering, agentic infrastructure, and architecture notes. Built with React 19, TanStack Start (SSR), TypeScript, and Tailwind v4.
 
----
+Live at [abinesh.blog](https://abinesh.blog).
 
-## 🛠️ Tech Stack & Architecture
+## Quick start
+
+Requires [Bun](https://bun.sh).
+
+```bash
+bun install
+bun dev
+```
+
+The dev server starts at `http://localhost:3000`.
+
+## Scripts
+
+| Command           | Purpose                                  |
+| ------------------ | ----------------------------------------- |
+| `bun dev`          | Start the Vite dev server                 |
+| `bun build`        | Production build                          |
+| `bun build:dev`    | Build in development mode                 |
+| `bun preview`      | Preview a production build locally        |
+| `bun lint`         | Run ESLint                                 |
+| `bun format`       | Format the codebase with Prettier          |
+| `bun test`         | Run the test suite (Bun test runner)       |
+
+## Stack
 
 - **Core**: React 19 + TypeScript
-- **Routing & SSR**: TanStack Start (File-based routing, Server Functions, SSR)
-- **Styling**: Vanilla CSS (custom timing variables, cubic-bezier easings, and prefers-reduced-motion locks)
-- **Runtime & Tools**: Bun (Runtime, package manager, and test runner)
-- **Build System**: Vite 8
+- **Routing & SSR**: TanStack Start — file-based routing, server functions, SSR
+- **Styling**: Tailwind CSS v4 + Radix UI primitives (`@radix-ui/react-*`), `class-variance-authority` for variants
+- **Content**: Blog posts authored as Markdown (`src/content/blog/`), rendered via `react-markdown` + `remark-gfm`
+- **Forms/validation**: `react-hook-form` + `zod`
+- **Runtime & tooling**: Bun (package manager, script runner, test runner), Vite 8
+- **Deployment**: Vercel, canonical host `abinesh.blog` (redirects from `www.` and the `.vercel.app` domain)
 
----
-
-## 📡 Key Features
-
-### 1. Interactive Topology Systems
-- **Blueprint Mapping**: Interactive SVG grid background that dynamically responds to card hover states, highlighting active paths (Memory, Context, Evals) and dimming non-relevant channels.
-- **Staggered Viewport Reveals**: Global `IntersectionObserver` in the site shell that triggers smooth fade-in and scale animations when elements enter the viewport.
-
-### 2. Entity SEO & Structured Data
-- **Knowledge Graph Optimization**: Integrated JSON-LD schemas for `Person`, `ProfilePage`, `WebSite`, `BreadcrumbList`, and `CollectionPage` mapping.
-- **Dynamic RSS Feed**: Server-rendered RSS 2.0 feed at `/rss.xml` compiling technical essays for syndication.
-- **Sitemap Generation**: Server-rendered `/sitemap.xml` listing indexable routes.
-
-### 3. Contact & Telemetry Dashboard
-- **Obfuscated Port Channels**: Direct SMTP/SSL mail channels base64-decoded on click to prevent static scraper email harvesting.
-- **Diagnostics Panel**: High-fidelity terminal emulator reflecting local system uptime, timezone, and operational telemetry.
-
----
-## 📁 Repository Structure
+## Repository structure
 
 ```
-├── public/                 # Static assets (Favicons, logos, WebP/SVG graphics)
+├── public/                  # Static assets — favicons, logos, images
 ├── src/
-│   ├── components/         # Shared UI components (SiteShell, Icons)
-│   ├── lib/                # Content definitions, metadata, and error utilities
-│   ├── routes/             # TanStack Router file-based page routes
-│   │   ├── __root.tsx      # Root layout, global SEO, and Person schema
-│   │   ├── index.tsx       # Homepage (Hero, Projects, Systems, Focus)
-│   │   ├── about.tsx       # About page (ProfilePage, career timeline)
-│   │   ├── rss[.]xml.ts    # Dynamic RSS syndication endpoint
-│   │   └── sitemap[.]xml.ts# Dynamic Sitemap endpoint
-│   ├── server.ts           # SSR Fetch handler & security headers middleware
-│   ├── start.ts            # Client hydration entry point
-│   └── styles.css          # Global styling tokens and transitions
-└── tests/                  # Integration, DOM, and static test suites
+│   ├── components/          # Shared UI (SiteShell, icons, ui/ primitives)
+│   ├── content/blog/         # Blog posts as Markdown files
+│   ├── hooks/                # Shared React hooks
+│   ├── lib/                  # Content definitions, metadata, utilities
+│   ├── routes/                # TanStack Router file-based routes (see src/routes/README.md)
+│   │   ├── __root.tsx         # Root layout, global SEO, Person schema
+│   │   ├── index.tsx          # Homepage
+│   │   ├── about.tsx          # About page
+│   │   ├── blog.tsx / blog_.$slug.tsx  # Blog index and post pages
+│   │   ├── projects.tsx       # Projects page
+│   │   ├── systems.tsx        # Systems/architecture page
+│   │   ├── contact.tsx        # Contact page
+│   │   ├── rss[.]xml.ts       # Server-rendered RSS 2.0 feed
+│   │   └── sitemap[.]xml.ts   # Server-rendered sitemap
+│   ├── server.ts              # SSR fetch handler and security headers middleware
+│   ├── start.ts                # Client hydration entry point
+│   └── styles.css              # Global styling tokens
+└── tests/                     # Integration and DOM tests (contact flow, adversarial cases)
 ```
 
----
+Routing conventions (file → URL, dynamic/splat segments, layout routes) are documented in `src/routes/README.md` — read that before adding a route.
 
-## 📄 License
+## Key features
 
-Copyright © 2026 Abinesh U. All rights reserved.
-All architectures and code documented in this repository are proprietary.
+- **SEO / structured data**: JSON-LD for `Person`, `ProfilePage`, `WebSite`, `BreadcrumbList`, and `CollectionPage`.
+- **RSS and sitemap**: server-rendered at `/rss.xml` and `/sitemap.xml`.
+- **Contact form hardening**: obfuscated mail channel to deter scraper harvesting, with adversarial test coverage in `tests/`.
+- **Interactive topology visuals**: SVG blueprint background with hover-linked highlighting, and viewport-triggered reveal animations via `IntersectionObserver`.
+
+## Writing a blog post
+
+Add a Markdown file to `src/content/blog/`. Existing posts are the format reference (frontmatter + body). The blog index and RSS feed pick up new posts automatically.
+
+## Contributing
+
+This is a personal site, not built to accept external contributions. If you're the author working from a new machine: clone, `bun install`, `bun dev`, and check `AGENTS.md` for git hygiene rules (no rewriting published history on the connected branch).
+
+## License
+
+Copyright © 2026 Abinesh U. All rights reserved. Code and content in this repository are proprietary.
