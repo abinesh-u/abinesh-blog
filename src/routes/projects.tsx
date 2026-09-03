@@ -10,7 +10,7 @@ export const Route = createFileRoute("/projects")({
       {
         name: "description",
         content:
-          "Architecture case studies: Hermes, Athena, and Aegis — production AI systems documented through problem, architecture, tradeoffs, capabilities and lessons.",
+          "Architecture case studies: Hermes, Athena, Aegis, and Sollu — production AI systems documented through problem, architecture, tradeoffs, capabilities and lessons.",
       },
       { property: "og:title", content: `Projects — ${siteMetadata.name}` },
       {
@@ -20,7 +20,10 @@ export const Route = createFileRoute("/projects")({
       { property: "og:url", content: `${siteMetadata.url}/projects` },
       { property: "og:image", content: siteMetadata.imageUrl },
       { name: "twitter:title", content: `Projects — ${siteMetadata.name}` },
-      { name: "twitter:description", content: "Production AI systems documented as architecture case studies." },
+      {
+        name: "twitter:description",
+        content: "Production AI systems documented as architecture case studies.",
+      },
       { name: "twitter:image", content: siteMetadata.imageUrl },
     ],
     links: [{ rel: "canonical", href: `${siteMetadata.url}/projects` }],
@@ -35,7 +38,8 @@ export const Route = createFileRoute("/projects")({
               "@id": `${siteMetadata.url}/projects/#webpage`,
               url: `${siteMetadata.url}/projects`,
               name: `Projects — ${siteMetadata.name}`,
-              description: "Architecture case studies: Hermes, Athena, and Aegis — production AI systems.",
+              description:
+                "Architecture case studies: Hermes, Athena, Aegis, and Sollu — production AI systems.",
               isPartOf: { "@id": `${siteMetadata.url}/#website` },
               about: { "@id": `${siteMetadata.url}/#person` },
               mainEntity: { "@id": `${siteMetadata.url}/#person` },
@@ -78,7 +82,6 @@ function Projects() {
   return (
     <SiteShell>
       <div className="bg-background text-foreground min-h-screen font-sans selection:bg-foreground selection:text-background">
-
         {/* ── PAGE HEADER ────────────────────────────────────────── */}
         <section className="mx-auto max-w-7xl px-6 lg:px-10 pt-16 pb-12 border-b hairline">
           <div className="flex items-center gap-4 mb-8">
@@ -93,8 +96,8 @@ function Projects() {
             </div>
             <div className="lg:col-span-5 lg:pt-2 flex items-start">
               <p className="text-sm text-muted-foreground leading-relaxed max-w-md">
-                Production-grade AI systems documented in the style of an engineering design review —
-                problem, architecture, tradeoffs, capabilities and lessons learned.
+                Production-grade AI systems documented in the style of an engineering design review
+                — problem, architecture, tradeoffs, capabilities and lessons learned.
               </p>
             </div>
           </div>
@@ -109,7 +112,6 @@ function Projects() {
               className="border hairline bg-background hover:bg-secondary/[0.04] hover:border-foreground/20 hover:-translate-y-1 hover:shadow-[0_8px_32px_rgba(0,0,0,0.03)] transition-all duration-500 ease-expo group reveal-trigger-scale"
               style={{ transitionDelay: `${index * 150}ms` }}
             >
-
               {/* ── Project Header */}
               <header className="grid grid-cols-12 gap-6 p-8 lg:p-10 border-b hairline">
                 <div className="col-span-12 md:col-span-2">
@@ -135,7 +137,9 @@ function Projects() {
                     className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground hover:text-foreground transition-colors border border-foreground/10 hover:border-foreground/30 px-3 py-1.5 inline-flex items-center gap-1 group/btn"
                   >
                     <span>Source</span>
-                    <span className="inline-block transition-transform duration-300 ease-expo group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5">↗</span>
+                    <span className="inline-block transition-transform duration-300 ease-expo group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5">
+                      ↗
+                    </span>
                   </a>
                   <span className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground/40 border border-foreground/[0.06] px-3 py-1.5 inline-block cursor-default select-none">
                     Docs →
@@ -145,7 +149,6 @@ function Projects() {
 
               {/* ── 01 Problem + 02 Architecture side by side */}
               <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x hairline border-b hairline">
-
                 {/* Problem */}
                 <div className="p-8 lg:p-10">
                   <div className="mono-meta text-muted-foreground mb-4">01 — Problem</div>
@@ -158,16 +161,20 @@ function Projects() {
                   <div className="flex flex-col items-start gap-0">
                     {p.pipeline.map((step, i) => (
                       <div key={step} className="flex flex-col items-start">
-                        <div className={`flex items-center gap-3 transition-colors duration-500 ${
-                          i === 0 || i === p.pipeline.length - 1
-                            ? "text-foreground font-medium"
-                            : "text-muted-foreground group-hover:text-foreground/80"
-                        }`}>
-                          <span className={`w-1.5 h-1.5 rounded-full flex-shrink-0 transition-all duration-500 ease-expo group-hover:bg-foreground group-hover:scale-110 group-hover:shadow-[0_0_8px_rgba(0,0,0,0.25)] dark:group-hover:shadow-[0_0_8px_rgba(255,255,255,0.25)] ${
+                        <div
+                          className={`flex items-center gap-3 transition-colors duration-500 ${
                             i === 0 || i === p.pipeline.length - 1
-                              ? "bg-foreground"
-                              : "bg-foreground/30"
-                          }`} />
+                              ? "text-foreground font-medium"
+                              : "text-muted-foreground group-hover:text-foreground/80"
+                          }`}
+                        >
+                          <span
+                            className={`w-1.5 h-1.5 rounded-full flex-shrink-0 transition-all duration-500 ease-expo group-hover:bg-foreground group-hover:scale-110 group-hover:shadow-[0_0_8px_rgba(0,0,0,0.25)] dark:group-hover:shadow-[0_0_8px_rgba(255,255,255,0.25)] ${
+                              i === 0 || i === p.pipeline.length - 1
+                                ? "bg-foreground"
+                                : "bg-foreground/30"
+                            }`}
+                          />
                           <span className="text-xs font-mono tracking-wide">{step}</span>
                         </div>
                         {i < p.pipeline.length - 1 && (
@@ -181,7 +188,6 @@ function Projects() {
 
               {/* ── 03 Tradeoffs + 04 Capabilities side by side */}
               <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x hairline border-b hairline">
-
                 {/* Tradeoffs */}
                 <div className="p-8 lg:p-10">
                   <div className="mono-meta text-muted-foreground mb-4">03 — Tradeoffs</div>
@@ -209,7 +215,10 @@ function Projects() {
                 <div className="mono-meta text-muted-foreground mb-5">05 — System Stack</div>
                 <div className="flex flex-wrap gap-x-8 gap-y-2">
                   {p.stack.map((tech) => (
-                    <span key={tech} className="flex items-center gap-2 text-xs text-muted-foreground font-mono group/tech hover:text-foreground transition-colors duration-300">
+                    <span
+                      key={tech}
+                      className="flex items-center gap-2 text-xs text-muted-foreground font-mono group/tech hover:text-foreground transition-colors duration-300"
+                    >
                       <span className="w-px h-3 bg-foreground/20 group-hover/tech:bg-foreground transition-colors duration-300" />
                       {tech}
                     </span>
@@ -222,11 +231,9 @@ function Projects() {
                 <div className="mono-meta text-muted-foreground mb-4">06 — Lessons Learned</div>
                 <p className="text-sm leading-relaxed max-w-3xl text-foreground/80">{p.lessons}</p>
               </div>
-
             </article>
           ))}
         </section>
-
       </div>
     </SiteShell>
   );

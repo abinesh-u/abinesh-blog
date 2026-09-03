@@ -9,4 +9,3 @@ export function SectionLabel({ index, children }: { index: string; children: Rea
     </div>
   );
 }
-

@@ -12,7 +12,11 @@ mock.module("@tanstack/react-router", () => {
       };
     },
     Link: ({ children, to, activeProps, activeOptions, ...props }: any) => {
-      return <a href={to} {...props}>{children}</a>;
+      return (
+        <a href={to} {...props}>
+          {children}
+        </a>
+      );
     },
   };
 });
@@ -51,10 +55,10 @@ describe("Contact Component - Dynamic DOM & Integration Validation", () => {
       siteMetadata.socials.x,
       siteMetadata.socials.devto,
       siteMetadata.socials.googleDev,
-      siteMetadata.socials.instagram
+      siteMetadata.socials.instagram,
     ];
-    const platformMatches = ecosystemMatches.filter(url => 
-      platformUrls.some(platUrl => url.includes(platUrl))
+    const platformMatches = ecosystemMatches.filter((url) =>
+      platformUrls.some((platUrl) => url.includes(platUrl)),
     );
     expect(platformMatches.length).toBe(6);
   });
@@ -114,9 +118,9 @@ describe("Contact Component - Dynamic DOM & Integration Validation", () => {
       siteMetadata.socials.x,
       siteMetadata.socials.devto,
       siteMetadata.socials.googleDev,
-      siteMetadata.socials.instagram
+      siteMetadata.socials.instagram,
     ];
-    links.forEach(link => {
+    links.forEach((link) => {
       expect(link.startsWith("http://") || link.startsWith("https://")).toBe(true);
     });
   });
@@ -248,7 +252,7 @@ describe("Contact Component - Dynamic DOM & Integration Validation", () => {
     const emailIndex = html.indexOf("abinesh.ai.ml [at] gmail.com");
     const emailProtocol = html.indexOf("SMTP / SSL");
     const emailAction = html.indexOf("SEND ↗");
-    
+
     expect(emailIndex).toBeGreaterThan(-1);
     expect(emailProtocol).toBeGreaterThan(-1);
     expect(emailAction).toBeGreaterThan(-1);

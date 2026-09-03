@@ -26,7 +26,7 @@ const commands = [
   "whoami",
   "fortune",
   "coffee",
-  "sudo hire"
+  "sudo hire",
 ];
 
 export function TerminalConsoleWidget() {
@@ -39,7 +39,7 @@ export function TerminalConsoleWidget() {
     { type: "system", text: "Registering MCP Tools..." },
     { type: "system", text: "Initializing Communication Gateway..." },
     { type: "system", text: "System Ready." },
-    { type: "system", text: 'Type "help" to begin.' }
+    { type: "system", text: 'Type "help" to begin.' },
   ]);
   const [inputVal, setInputVal] = useState("");
   const [loading, setLoading] = useState(false);
@@ -52,11 +52,13 @@ export function TerminalConsoleWidget() {
 
   // Client-side boot flow & periodic background logs
   useEffect(() => {
-    const isBooted = typeof window !== "undefined" && window.sessionStorage.getItem("agent-runtime-booted") === "true";
+    const isBooted =
+      typeof window !== "undefined" &&
+      window.sessionStorage.getItem("agent-runtime-booted") === "true";
     if (isBooted) {
       setHistory([
         { type: "system", text: "Abinesh U AI Agent [Version 2.0.6]" },
-        { type: "system", text: "System Ready. Type 'help' to begin." }
+        { type: "system", text: "System Ready. Type 'help' to begin." },
       ]);
       setBootComplete(true);
       return;
@@ -72,7 +74,7 @@ export function TerminalConsoleWidget() {
       { text: "Registering MCP Tools...", delay: 1350 },
       { text: "Initializing Communication Gateway...", delay: 1550 },
       { text: "System Ready.", delay: 1750 },
-      { text: 'Type "help" to begin.', delay: 1950 }
+      { text: 'Type "help" to begin.', delay: 1950 },
     ];
 
     sequence.forEach((step) => {
@@ -106,20 +108,17 @@ export function TerminalConsoleWidget() {
       "Knowledge graph updated.",
       "MCP Tool Servers connection stable.",
       "Context compression pipeline executed.",
-      "Decision engine metrics calibrated."
+      "Decision engine metrics calibrated.",
     ];
 
     const interval = setInterval(() => {
       const timeString = new Date().toLocaleTimeString([], {
         hour: "2-digit",
         minute: "2-digit",
-        second: "2-digit"
+        second: "2-digit",
       });
       const randomMsg = logMessages[Math.floor(Math.random() * logMessages.length)];
-      setHistory((prev) => [
-        ...prev,
-        { type: "system", text: `[${timeString}] ${randomMsg}` }
-      ]);
+      setHistory((prev) => [...prev, { type: "system", text: `[${timeString}] ${randomMsg}` }]);
     }, 30000); // every 30s
 
     return () => clearInterval(interval);
@@ -163,7 +162,7 @@ export function TerminalConsoleWidget() {
             { type: "output", text: "linkedin     - Professional graph node" },
             { type: "output", text: "vision       - Engineering mission" },
             { type: "output", text: "clear        - Clear buffer" },
-            { type: "system", text: "--------------------------------" }
+            { type: "system", text: "--------------------------------" },
           ];
           break;
         case "status":
@@ -179,7 +178,7 @@ export function TerminalConsoleWidget() {
             { type: "output", text: "" },
             { type: "output", text: "Average Response" },
             { type: "output", text: "<24 Hours" },
-            { type: "system", text: "--------------------------------" }
+            { type: "system", text: "--------------------------------" },
           ];
           break;
         case "stack":
@@ -204,7 +203,7 @@ export function TerminalConsoleWidget() {
             { type: "output", text: "INFRASTRUCTURE" },
             { type: "output", text: "Docker" },
             { type: "output", text: "Vercel" },
-            { type: "output", text: "GPU Runtime" }
+            { type: "output", text: "GPU Runtime" },
           ];
           break;
         case "architecture":
@@ -215,27 +214,27 @@ export function TerminalConsoleWidget() {
             { type: "output", text: "✓ RAG Pipelines" },
             { type: "output", text: "✓ MCP Integrations" },
             { type: "output", text: "✓ Evaluation Frameworks" },
-            { type: "output", text: "✓ Production Deployment" }
+            { type: "output", text: "✓ Production Deployment" },
           ];
           break;
         case "whoami":
           outputLines = [
             { type: "output", text: "Abinesh U" },
             { type: "output", text: "AI Engineer" },
-            { type: "output", text: "Designing intelligent systems that think before they act." }
+            { type: "output", text: "Designing intelligent systems that think before they act." },
           ];
           break;
         case "coffee":
           outputLines = [
             { type: "output", text: "ERROR" },
             { type: "output", text: "Coffee module unavailable." },
-            { type: "output", text: "Engineer recharge required." }
+            { type: "output", text: "Engineer recharge required." },
           ];
           break;
         case "sudo hire":
           outputLines = [
             { type: "output", text: "Permission Granted." },
-            { type: "output", text: "Opening communication channel..." }
+            { type: "output", text: "Opening communication channel..." },
           ];
           setTimeout(() => {
             document.getElementById("channels")?.scrollIntoView({ behavior: "smooth" });
@@ -248,14 +247,17 @@ export function TerminalConsoleWidget() {
         case "about":
           outputLines = [
             { type: "output", text: "Abinesh U is an AI Engineer and Systems Architect." },
-            { type: "output", text: "Focused on agentic loops, custom context routing, and MLOps." }
+            {
+              type: "output",
+              text: "Focused on agentic loops, custom context routing, and MLOps.",
+            },
           ];
           break;
         case "projects":
           outputLines = [
             { type: "output", text: "PRJ-01 : Hermes - Voice Intelligence" },
             { type: "output", text: "PRJ-02 : Athena - Enterprise Retrieval" },
-            { type: "output", text: "PRJ-03 : Aegis  - Decision Governance" }
+            { type: "output", text: "PRJ-03 : Aegis  - Decision Governance" },
           ];
           break;
         case "systems":
@@ -271,7 +273,7 @@ export function TerminalConsoleWidget() {
             { type: "output", text: "✓ Aegis" },
             { type: "output", text: "Evaluation & Security Framework" },
             { type: "output", text: "" },
-            { type: "system", text: 'Type "open <name>" (e.g. open hermes) to inspect.' }
+            { type: "system", text: 'Type "open <name>" (e.g. open hermes) to inspect.' },
           ];
           break;
         case "open":
@@ -279,13 +281,13 @@ export function TerminalConsoleWidget() {
           if (!target) {
             outputLines = [
               { type: "output", text: "Usage: open <module>" },
-              { type: "output", text: "Available modules: hermes, athena, aegis" }
+              { type: "output", text: "Available modules: hermes, athena, aegis" },
             ];
           } else if (target === "hermes" || target === "athena" || target === "aegis") {
             const capitalize = target.charAt(0).toUpperCase() + target.slice(1);
             outputLines = [
               { type: "output", text: `Opening ${capitalize}...` },
-              { type: "output", text: "Redirecting..." }
+              { type: "output", text: "Redirecting..." },
             ];
             setTimeout(() => {
               if (typeof window !== "undefined") {
@@ -295,7 +297,7 @@ export function TerminalConsoleWidget() {
           } else {
             outputLines = [
               { type: "output", text: `Module not detected: ${target}` },
-              { type: "output", text: "Available modules: hermes, athena, aegis" }
+              { type: "output", text: "Available modules: hermes, athena, aegis" },
             ];
           }
           break;
@@ -304,45 +306,37 @@ export function TerminalConsoleWidget() {
             { type: "output", text: "ART-08 : The Shape of Agentic Systems" },
             { type: "output", text: "ART-07 : Memory Is the System" },
             { type: "output", text: "ART-06 : RAG Is a Retrieval Problem" },
-            { type: "output", text: "ART-05 : Evals as Product Engineering" }
+            { type: "output", text: "ART-05 : Evals as Product Engineering" },
           ];
           break;
         case "contact":
           outputLines = [
             { type: "output", text: "EMAIL    : abinesh.ai.ml@gmail.com" },
             { type: "output", text: "LINKEDIN : /in/abineshu" },
-            { type: "output", text: "GITHUB   : @abinesh-u" }
+            { type: "output", text: "GITHUB   : @abinesh-u" },
           ];
           break;
         case "availability":
-          outputLines = [
-            { type: "output", text: "AVAILABILITY : ACCEPTING SELECT ADVISORY" }
-          ];
+          outputLines = [{ type: "output", text: "AVAILABILITY : ACCEPTING SELECT ADVISORY" }];
           break;
         case "location":
-          outputLines = [
-            { type: "output", text: "BENGALURU, IN" }
-          ];
+          outputLines = [{ type: "output", text: "BENGALURU, IN" }];
           break;
         case "resume":
           outputLines = [
             { type: "output", text: "RESUME LINK" },
-            { type: "output", text: "Request resume via email: abinesh.ai.ml@gmail.com" }
+            { type: "output", text: "Request resume via email: abinesh.ai.ml@gmail.com" },
           ];
           break;
         case "github":
-          outputLines = [
-            { type: "output", text: "https://github.com/abinesh-u" }
-          ];
+          outputLines = [{ type: "output", text: "https://github.com/abinesh-u" }];
           break;
         case "linkedin":
-          outputLines = [
-            { type: "output", text: "https://linkedin.com/in/abineshu" }
-          ];
+          outputLines = [{ type: "output", text: "https://linkedin.com/in/abineshu" }];
           break;
         case "vision":
           outputLines = [
-            { type: "output", text: "Designing intelligent systems that think before they act." }
+            { type: "output", text: "Designing intelligent systems that think before they act." },
           ];
           break;
         case "fortune":
@@ -350,28 +344,29 @@ export function TerminalConsoleWidget() {
             "Simple systems scale farther.",
             "Every agent deserves good memory.",
             "Architecture is communication.",
-            "Design for orchestration, not automation."
+            "Design for orchestration, not automation.",
           ];
           const randomQuote = quotes[Math.floor(Math.random() * quotes.length)];
-          outputLines = [
-            { type: "output", text: `"${randomQuote}"` }
-          ];
+          outputLines = [{ type: "output", text: `"${randomQuote}"` }];
           break;
         default:
           outputLines = [
             { type: "output", text: "Command not found." },
-            { type: "output", text: "Type \"help\" for available commands." }
+            { type: "output", text: 'Type "help" for available commands.' },
           ];
       }
 
       // Write lines staggered with a 50ms interval to feel premium & dynamic
       outputLines.forEach((line, index) => {
-        setTimeout(() => {
-          setHistory((prev) => [...prev, line]);
-          if (index === outputLines.length - 1) {
-            setLoading(false);
-          }
-        }, (index + 1) * 50);
+        setTimeout(
+          () => {
+            setHistory((prev) => [...prev, line]);
+            if (index === outputLines.length - 1) {
+              setLoading(false);
+            }
+          },
+          (index + 1) * 50,
+        );
       });
     }, 80);
   };
@@ -391,7 +386,7 @@ export function TerminalConsoleWidget() {
         setHistory((prev) => [
           ...prev,
           { type: "input", text: `agent@abinesh.blog:~$ ${inputVal}` },
-          { type: "output", text: matches.join("    ") }
+          { type: "output", text: matches.join("    ") },
         ]);
       }
     } else if (e.key === "ArrowUp") {
@@ -459,9 +454,7 @@ export function TerminalConsoleWidget() {
           </div>
         ))}
         {loading && (
-          <div className="text-foreground/40 animate-pulse">
-            &gt; Executing pipeline...
-          </div>
+          <div className="text-foreground/40 animate-pulse">&gt; Executing pipeline...</div>
         )}
       </div>
 
@@ -502,7 +495,9 @@ export function TerminalConsoleWidget() {
             />
             <div className="flex-1 font-mono text-[11px] text-foreground select-none pointer-events-none flex items-center">
               <span>{inputVal || (loading || !bootComplete ? "" : "Type help...")}</span>
-              {(!loading && bootComplete) && <span className="inline-block w-1.5 h-3.5 bg-foreground/75 ml-0.5 animate-blink" />}
+              {!loading && bootComplete && (
+                <span className="inline-block w-1.5 h-3.5 bg-foreground/75 ml-0.5 animate-blink" />
+              )}
             </div>
           </div>
           <button

@@ -12,39 +12,49 @@ export function Hero({ activeMapping }: { activeMapping: string | null }) {
               <span className="mono-meta text-muted-foreground">01 / Design · Build · Scale</span>
               <span className="h-px w-20 bg-foreground" />
             </div>
-            
+
             <h1 className="mt-10 display-xl">
-              <span className="inline-block opacity-0 animate-reveal [animation-delay:150ms]">Designing</span>
+              <span className="inline-block opacity-0 animate-reveal [animation-delay:150ms]">
+                Designing
+              </span>
               <br />
-              <span className="inline-block opacity-0 animate-reveal [animation-delay:250ms]">Intelligent</span>
+              <span className="inline-block opacity-0 animate-reveal [animation-delay:250ms]">
+                Intelligent
+              </span>
               <br />
-              <span className="inline-block opacity-0 animate-reveal [animation-delay:350ms] italic font-normal">Systems.</span>
+              <span className="inline-block opacity-0 animate-reveal [animation-delay:350ms] italic font-normal">
+                Systems.
+              </span>
             </h1>
-            
+
             <div className="mt-10 flex items-center gap-4 opacity-0 animate-reveal [animation-delay:450ms]">
               <span className="h-px w-12 bg-foreground" />
               <span className="mono-caps">Abinesh U — AI Engineer</span>
             </div>
-            
+
             <p className="mt-10 body-lead opacity-0 animate-reveal [animation-delay:550ms]">
-              I design and document agentic AI, multi-agent architectures and the infrastructure that
-              takes them into production.
+              I design and document agentic AI, multi-agent architectures and the infrastructure
+              that takes them into production.
             </p>
-            
+
             <div className="mt-12 flex flex-wrap gap-3 opacity-0 animate-reveal [animation-delay:650ms]">
               <Link
                 to="/systems"
                 className="group text-xs font-mono uppercase tracking-widest bg-foreground text-background px-5 py-3 hover:opacity-90 transition-all duration-300"
               >
                 <span>Explore Systems</span>{" "}
-                <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1.5">→</span>
+                <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1.5">
+                  →
+                </span>
               </Link>
               <Link
                 to="/about"
                 className="group text-xs font-mono uppercase tracking-widest border border-foreground px-5 py-3 hover:bg-foreground hover:text-background transition-colors duration-300"
               >
                 <span>About Abinesh</span>{" "}
-                <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1">→</span>
+                <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1">
+                  →
+                </span>
               </Link>
             </div>
           </div>
@@ -64,7 +74,7 @@ export function Hero({ activeMapping }: { activeMapping: string | null }) {
       <section className="relative border-b hairline bg-background py-16 overflow-hidden">
         {/* Subtle grid background to match the hero */}
         <div className="absolute inset-0 dot-bg opacity-[0.06] pointer-events-none select-none" />
-        
+
         <style>{`
           @keyframes blueprint-flow-horizontal {
             from { stroke-dashoffset: 0; }
@@ -95,15 +105,18 @@ export function Hero({ activeMapping }: { activeMapping: string | null }) {
 
         <div className="relative mx-auto max-w-7xl px-6 lg:px-10">
           <div className="flex flex-col md:flex-row justify-between items-center gap-6 md:gap-4 relative">
-            
             {/* Step 1: SYSTEMS */}
             <div className="relative z-10 w-full md:max-w-[15rem] flex-1 p-4 border border-foreground/10 dark:border-foreground/5 bg-background/60 backdrop-blur-[2px] rounded hover:border-foreground/25 dark:hover:border-foreground/20 hover:bg-background/80 transition-all duration-300 group">
               <div className="flex items-center justify-between mb-2">
-                <span className="font-mono text-[9px] font-bold tracking-[0.2em] text-foreground/35 select-none">SYS_NODE_01</span>
+                <span className="font-mono text-[9px] font-bold tracking-[0.2em] text-foreground/35 select-none">
+                  SYS_NODE_01
+                </span>
                 <span className="w-1.5 h-1.5 border border-foreground/20 bg-background group-hover:bg-foreground/45 transition-colors" />
               </div>
               <div className="space-y-1">
-                <span className="block font-mono text-[9px] font-bold tracking-[0.2em] text-foreground/45 uppercase select-none">SYSTEMS</span>
+                <span className="block font-mono text-[9px] font-bold tracking-[0.2em] text-foreground/45 uppercase select-none">
+                  SYSTEMS
+                </span>
                 <span className="block text-sm font-medium tracking-tight text-foreground/80">
                   Growing<span className="animate-blink text-muted-foreground/80">_</span>
                 </span>
@@ -155,11 +168,15 @@ export function Hero({ activeMapping }: { activeMapping: string | null }) {
             {/* Step 2: KNOWLEDGE */}
             <div className="relative z-10 w-full md:max-w-[15rem] flex-1 p-4 border border-foreground/10 dark:border-foreground/5 bg-background/60 backdrop-blur-[2px] rounded hover:border-foreground/25 dark:hover:border-foreground/20 hover:bg-background/80 transition-all duration-300 group">
               <div className="flex items-center justify-between mb-2">
-                <span className="font-mono text-[9px] font-bold tracking-[0.2em] text-foreground/35 select-none">KNL_NODE_02</span>
+                <span className="font-mono text-[9px] font-bold tracking-[0.2em] text-foreground/35 select-none">
+                  KNL_NODE_02
+                </span>
                 <span className="w-1.5 h-1.5 border border-foreground/20 bg-background group-hover:bg-foreground/45 transition-colors" />
               </div>
               <div className="space-y-1">
-                <span className="block font-mono text-[9px] font-bold tracking-[0.2em] text-foreground/45 uppercase select-none">KNOWLEDGE</span>
+                <span className="block font-mono text-[9px] font-bold tracking-[0.2em] text-foreground/45 uppercase select-none">
+                  KNOWLEDGE
+                </span>
                 <span className="block text-sm font-medium tracking-tight text-foreground/80">
                   Compounding<span className="animate-blink text-muted-foreground/80">_</span>
                 </span>
@@ -211,11 +228,15 @@ export function Hero({ activeMapping }: { activeMapping: string | null }) {
             {/* Step 3: PROJECTS */}
             <div className="relative z-10 w-full md:max-w-[15rem] flex-1 p-4 border border-foreground/10 dark:border-foreground/5 bg-background/60 backdrop-blur-[2px] rounded hover:border-foreground/25 dark:hover:border-foreground/20 hover:bg-background/80 transition-all duration-300 group">
               <div className="flex items-center justify-between mb-2">
-                <span className="font-mono text-[9px] font-bold tracking-[0.2em] text-foreground/35 select-none">PRJ_NODE_03</span>
+                <span className="font-mono text-[9px] font-bold tracking-[0.2em] text-foreground/35 select-none">
+                  PRJ_NODE_03
+                </span>
                 <span className="w-1.5 h-1.5 border border-foreground/20 bg-background group-hover:bg-foreground/45 transition-colors" />
               </div>
               <div className="space-y-1">
-                <span className="block font-mono text-[9px] font-bold tracking-[0.2em] text-foreground/45 uppercase select-none">PROJECTS</span>
+                <span className="block font-mono text-[9px] font-bold tracking-[0.2em] text-foreground/45 uppercase select-none">
+                  PROJECTS
+                </span>
                 <span className="block text-sm font-medium tracking-tight text-foreground/80">
                   Shipping<span className="animate-blink text-muted-foreground/80">_</span>
                 </span>
@@ -267,11 +288,15 @@ export function Hero({ activeMapping }: { activeMapping: string | null }) {
             {/* Step 4: LEARNING */}
             <div className="relative z-10 w-full md:max-w-[15rem] flex-1 p-4 border border-foreground/10 dark:border-foreground/5 bg-background/60 backdrop-blur-[2px] rounded hover:border-foreground/25 dark:hover:border-foreground/20 hover:bg-background/80 transition-all duration-300 group">
               <div className="flex items-center justify-between mb-2">
-                <span className="font-mono text-[9px] font-bold tracking-[0.2em] text-foreground/35 select-none">LRN_NODE_04</span>
+                <span className="font-mono text-[9px] font-bold tracking-[0.2em] text-foreground/35 select-none">
+                  LRN_NODE_04
+                </span>
                 <span className="w-1.5 h-1.5 border border-foreground/20 bg-background group-hover:bg-foreground/45 transition-colors" />
               </div>
               <div className="space-y-1">
-                <span className="block font-mono text-[9px] font-bold tracking-[0.2em] text-foreground/45 uppercase select-none">LEARNING</span>
+                <span className="block font-mono text-[9px] font-bold tracking-[0.2em] text-foreground/45 uppercase select-none">
+                  LEARNING
+                </span>
                 <span className="block text-sm font-medium tracking-tight text-foreground/80">
                   Never Stops<span className="animate-blink text-muted-foreground/80">_</span>
                 </span>
@@ -284,7 +309,6 @@ export function Hero({ activeMapping }: { activeMapping: string | null }) {
                 </span>
               </div>
             </div>
-
           </div>
         </div>
       </section>
@@ -309,18 +333,27 @@ export function HeroArchitectureBackground({ activeMapping }: { activeMapping: s
 export function GridBackground({ activeMapping }: { activeMapping: string | null }) {
   const getOpacity = (nodeId: string) => {
     if (!activeMapping) return 1.0;
-    
+
     // Check which nodes are active for each map
-    if (activeMapping === "memory" && ["shared-memory", "vector-db", "knowledge-base"].includes(nodeId)) {
+    if (
+      activeMapping === "memory" &&
+      ["shared-memory", "vector-db", "knowledge-base"].includes(nodeId)
+    ) {
       return 1.0;
     }
-    if (activeMapping === "eval" && ["response-engine", "user", "analysis-agent"].includes(nodeId)) {
+    if (
+      activeMapping === "eval" &&
+      ["response-engine", "user", "analysis-agent"].includes(nodeId)
+    ) {
       return 1.0;
     }
-    if (activeMapping === "context" && ["orchestrator", "shared-memory", "tools", "knowledge-base"].includes(nodeId)) {
+    if (
+      activeMapping === "context" &&
+      ["orchestrator", "shared-memory", "tools", "knowledge-base"].includes(nodeId)
+    ) {
       return 1.0;
     }
-    
+
     return 0.15;
   };
 
@@ -333,8 +366,8 @@ export function GridBackground({ activeMapping }: { activeMapping: string | null
 
   const getBorderColor = (nodeId: string) => {
     if (!activeMapping) return "stroke-foreground/15 dark:stroke-foreground/10";
-    return getOpacity(nodeId) === 1.0 
-      ? "stroke-foreground/45 dark:stroke-foreground/35 drop-shadow-[0_0_4px_rgba(0,0,0,0.1)]" 
+    return getOpacity(nodeId) === 1.0
+      ? "stroke-foreground/45 dark:stroke-foreground/35 drop-shadow-[0_0_4px_rgba(0,0,0,0.1)]"
       : "stroke-foreground/5 dark:stroke-foreground/[0.03]";
   };
 
@@ -414,9 +447,23 @@ export function GridBackground({ activeMapping }: { activeMapping: string | null
         />
 
         {/* ORCHESTRATOR -> 3 AGENTS */}
-        <line x1="600" y1="142" x2="600" y2="165" className="blueprint-path" strokeOpacity={getLineOpacity("orchestrator", "coding-agent")} />
+        <line
+          x1="600"
+          y1="142"
+          x2="600"
+          y2="165"
+          className="blueprint-path"
+          strokeOpacity={getLineOpacity("orchestrator", "coding-agent")}
+        />
         {/* Horizontal Split */}
-        <line x1="430" y1="165" x2="770" y2="165" className="blueprint-path" strokeOpacity={activeMapping ? 0.08 : 0.45} />
+        <line
+          x1="430"
+          y1="165"
+          x2="770"
+          y2="165"
+          className="blueprint-path"
+          strokeOpacity={activeMapping ? 0.08 : 0.45}
+        />
         {/* Down to RESEARCH */}
         <line
           x1="430"
@@ -449,11 +496,39 @@ export function GridBackground({ activeMapping }: { activeMapping: string | null
         />
 
         {/* 3 AGENTS -> SHARED MEMORY */}
-        <line x1="430" y1="235" x2="430" y2="265" className="blueprint-path" strokeOpacity={getLineOpacity("research-agent", "shared-memory")} />
-        <line x1="600" y1="235" x2="600" y2="265" className="blueprint-path" strokeOpacity={getLineOpacity("coding-agent", "shared-memory")} />
-        <line x1="770" y1="235" x2="770" y2="265" className="blueprint-path" strokeOpacity={getLineOpacity("analysis-agent", "shared-memory")} />
+        <line
+          x1="430"
+          y1="235"
+          x2="430"
+          y2="265"
+          className="blueprint-path"
+          strokeOpacity={getLineOpacity("research-agent", "shared-memory")}
+        />
+        <line
+          x1="600"
+          y1="235"
+          x2="600"
+          y2="265"
+          className="blueprint-path"
+          strokeOpacity={getLineOpacity("coding-agent", "shared-memory")}
+        />
+        <line
+          x1="770"
+          y1="235"
+          x2="770"
+          y2="265"
+          className="blueprint-path"
+          strokeOpacity={getLineOpacity("analysis-agent", "shared-memory")}
+        />
         {/* Horizontal Merge */}
-        <line x1="430" y1="265" x2="770" y2="265" className="blueprint-path" strokeOpacity={activeMapping ? 0.08 : 0.45} />
+        <line
+          x1="430"
+          y1="265"
+          x2="770"
+          y2="265"
+          className="blueprint-path"
+          strokeOpacity={activeMapping ? 0.08 : 0.45}
+        />
         {/* Down to SHARED MEMORY */}
         <line
           x1="600"
@@ -466,9 +541,23 @@ export function GridBackground({ activeMapping }: { activeMapping: string | null
         />
 
         {/* SHARED MEMORY -> EXTERNAL RESOURCES */}
-        <line x1="600" y1="339" x2="600" y2="370" className="blueprint-path" strokeOpacity={getLineOpacity("shared-memory", "tools")} />
+        <line
+          x1="600"
+          y1="339"
+          x2="600"
+          y2="370"
+          className="blueprint-path"
+          strokeOpacity={getLineOpacity("shared-memory", "tools")}
+        />
         {/* Horizontal Split */}
-        <line x1="430" y1="370" x2="770" y2="370" className="blueprint-path" strokeOpacity={activeMapping ? 0.08 : 0.45} />
+        <line
+          x1="430"
+          y1="370"
+          x2="770"
+          y2="370"
+          className="blueprint-path"
+          strokeOpacity={activeMapping ? 0.08 : 0.45}
+        />
         {/* Down to VECTOR DB */}
         <line
           x1="430"
@@ -501,11 +590,39 @@ export function GridBackground({ activeMapping }: { activeMapping: string | null
         />
 
         {/* EXTERNAL RESOURCES -> RESPONSE ENGINE */}
-        <line x1="430" y1="440" x2="430" y2="470" className="blueprint-path" strokeOpacity={getLineOpacity("vector-db", "response-engine")} />
-        <line x1="600" y1="440" x2="600" y2="470" className="blueprint-path" strokeOpacity={getLineOpacity("tools", "response-engine")} />
-        <line x1="770" y1="440" x2="770" y2="470" className="blueprint-path" strokeOpacity={getLineOpacity("knowledge-base", "response-engine")} />
+        <line
+          x1="430"
+          y1="440"
+          x2="430"
+          y2="470"
+          className="blueprint-path"
+          strokeOpacity={getLineOpacity("vector-db", "response-engine")}
+        />
+        <line
+          x1="600"
+          y1="440"
+          x2="600"
+          y2="470"
+          className="blueprint-path"
+          strokeOpacity={getLineOpacity("tools", "response-engine")}
+        />
+        <line
+          x1="770"
+          y1="440"
+          x2="770"
+          y2="470"
+          className="blueprint-path"
+          strokeOpacity={getLineOpacity("knowledge-base", "response-engine")}
+        />
         {/* Horizontal Merge */}
-        <line x1="430" y1="470" x2="770" y2="470" className="blueprint-path" strokeOpacity={activeMapping ? 0.08 : 0.45} />
+        <line
+          x1="430"
+          y1="470"
+          x2="770"
+          y2="470"
+          className="blueprint-path"
+          strokeOpacity={activeMapping ? 0.08 : 0.45}
+        />
         {/* Down to RESPONSE ENGINE */}
         <line
           x1="600"

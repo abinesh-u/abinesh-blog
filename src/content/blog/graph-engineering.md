@@ -36,13 +36,13 @@ The term has accelerated in practitioner discussion because builders are encount
 
 Before drawing an architecture, separate four things that are regularly collapsed into the word “agent.”
 
-| Term | What it is | Question it answers |
-| --- | --- | --- |
-| **Agent** | A probabilistic actor that interprets context and proposes actions | What could happen next? |
-| **Node** | Any work unit: an agent, deterministic function, evaluator, or human gate | Who or what performs this responsibility? |
-| **Loop** | A bounded feedback cycle with a goal, evidence, budget, and stop rule | How does this work unit converge? |
-| **Graph** | The topology of nodes, transitions, state, dependencies, and authority | How does the system coordinate work? |
-| **Governor** | The owner of a decision when nodes disagree or risk is high | Who has the authority to resolve this? |
+| Term         | What it is                                                                | Question it answers                       |
+| ------------ | ------------------------------------------------------------------------- | ----------------------------------------- |
+| **Agent**    | A probabilistic actor that interprets context and proposes actions        | What could happen next?                   |
+| **Node**     | Any work unit: an agent, deterministic function, evaluator, or human gate | Who or what performs this responsibility? |
+| **Loop**     | A bounded feedback cycle with a goal, evidence, budget, and stop rule     | How does this work unit converge?         |
+| **Graph**    | The topology of nodes, transitions, state, dependencies, and authority    | How does the system coordinate work?      |
+| **Governor** | The owner of a decision when nodes disagree or risk is high               | Who has the authority to resolve this?    |
 
 Not every node should be an agent. Routing, schema validation, permissions, idempotency checks, joins, and budget enforcement are usually better as deterministic software. They are faster, cheaper, easier to test, and less likely to invent a reason to proceed.
 
@@ -86,7 +86,7 @@ This is familiar terrain in distributed systems: interfaces, ownership, retries,
 
 Each node should own one coherent responsibility. A research node gathers and normalizes evidence. An implementation node produces a candidate change. A verifier evaluates the artifact against an independent check. A human gate approves an irreversible action.
 
-Avoid role names that hide ownership. “Planner,” “worker,” and “critic” sound useful but do not explain what a node can read, change, or approve. Prefer boundaries grounded in a real artifact and permission: *triage incident*, *extract source-backed claims*, *run migration in a sandbox*, *approve production deployment*.
+Avoid role names that hide ownership. “Planner,” “worker,” and “critic” sound useful but do not explain what a node can read, change, or approve. Prefer boundaries grounded in a real artifact and permission: _triage incident_, _extract source-backed claims_, _run migration in a sandbox_, _approve production deployment_.
 
 ### 4.2 State schema
 
@@ -151,7 +151,6 @@ Intake → Triage → Investigate → Implement ⇄ Test / repair → Independen
                                                                     └── risk or conflict → human governor
 ```
 
-
 The implementation loop is intentionally local. It can modify code, run sandboxed tests, read resulting failures, and make a bounded repair attempt. It cannot silently lower acceptance criteria, approve its own output, or deploy to production.
 
 Independent verification is a separate node because it has a different incentive and authority. It checks the artifact against the original contract. It might run tests, inspect a diff, validate a schema, or ask a separate evaluator to review a claim. The exact technique is less important than the separation: the node that generated a result should not be the only node that accepts it.
@@ -162,21 +161,21 @@ The graph also makes failure useful. An evidence gap returns to investigation; a
 
 More nodes do not automatically make a system safer. They create new failure modes that a good graph makes visible.
 
-| Failure mode | What it looks like | Design response |
-| --- | --- | --- |
-| Ambiguous ownership | Two agents each assume the other approved a change | Assign a single governor and explicit write authority |
-| Shared-state race | Parallel branches overwrite or invalidate each other | Use versioned state, immutable evidence, and merge rules |
-| Context leakage | A speculative result becomes accepted fact downstream | Separate proposals from verified facts and preserve provenance |
-| Invalid join | All branches finish, but their outputs conflict | Define join preconditions and a conflict-resolution route |
-| Circular delegation | Agents hand work around without a new observation | Bound cycles and require evidence before retrying |
-| Consensus theatre | Several agents agree because they inherited the same flawed context | Use independent evidence, diverse checks, or a human gate |
-| Unbounded fan-out | A broad task spawns many costly, duplicated branches | Set concurrency, spend, and deduplication limits |
+| Failure mode        | What it looks like                                                  | Design response                                                |
+| ------------------- | ------------------------------------------------------------------- | -------------------------------------------------------------- |
+| Ambiguous ownership | Two agents each assume the other approved a change                  | Assign a single governor and explicit write authority          |
+| Shared-state race   | Parallel branches overwrite or invalidate each other                | Use versioned state, immutable evidence, and merge rules       |
+| Context leakage     | A speculative result becomes accepted fact downstream               | Separate proposals from verified facts and preserve provenance |
+| Invalid join        | All branches finish, but their outputs conflict                     | Define join preconditions and a conflict-resolution route      |
+| Circular delegation | Agents hand work around without a new observation                   | Bound cycles and require evidence before retrying              |
+| Consensus theatre   | Several agents agree because they inherited the same flawed context | Use independent evidence, diverse checks, or a human gate      |
+| Unbounded fan-out   | A broad task spawns many costly, duplicated branches                | Set concurrency, spend, and deduplication limits               |
 
 The warning is not “never use graphs.” It is that coordination complexity must pay for itself. A two-step task with one owner rarely needs a multi-agent topology. A typed function call and a deterministic test may be the superior architecture.
 
 ## 7. Graphs and Knowledge Graphs Solve Different Problems
 
-The word *graph* also invites another common confusion.
+The word _graph_ also invites another common confusion.
 
 A **knowledge graph** represents connected domain information: entities, relationships, provenance, and semantics. RDF represents these as subject–predicate–object triples, while property-graph systems model nodes, edges, labels, and properties. The graph is a substrate for retrieval, reasoning, and data integration.
 
@@ -217,4 +216,3 @@ Prompting changes what a model is likely to say. Context engineering changes wha
 Graph engineering adds the missing outer structure: how several bounded work units share state, hand off artifacts, run in parallel, resolve conflict, and stop under an authority that is visible to operators.
 
 The name may change. The underlying requirement will not. Once a system contains more than one actor, reliability depends less on the intelligence of any individual node and more on the contracts that govern their relationships.
-

@@ -17,15 +17,15 @@ The dev server starts at `http://localhost:3000`.
 
 ## Scripts
 
-| Command           | Purpose                                  |
-| ------------------ | ----------------------------------------- |
-| `bun dev`          | Start the Vite dev server                 |
-| `bun build`        | Production build                          |
-| `bun build:dev`    | Build in development mode                 |
-| `bun preview`      | Preview a production build locally        |
-| `bun lint`         | Run ESLint                                 |
-| `bun format`       | Format the codebase with Prettier          |
-| `bun test`         | Run the test suite (Bun test runner)       |
+| Command         | Purpose                              |
+| --------------- | ------------------------------------ |
+| `bun dev`       | Start the Vite dev server            |
+| `bun build`     | Production build                     |
+| `bun build:dev` | Build in development mode            |
+| `bun preview`   | Preview a production build locally   |
+| `bun lint`      | Run ESLint                           |
+| `bun format`    | Format the codebase with Prettier    |
+| `bun test`      | Run the test suite (Bun test runner) |
 
 ## Stack
 

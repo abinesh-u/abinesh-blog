@@ -34,7 +34,8 @@ export const Route = createFileRoute("/blog")({
               "@id": `${siteMetadata.url}/blog/#webpage`,
               url: `${siteMetadata.url}/blog`,
               name: `Blog — ${siteMetadata.name}`,
-              description: "Long-form essays and architecture breakdowns on agentic AI and systems engineering.",
+              description:
+                "Long-form essays and architecture breakdowns on agentic AI and systems engineering.",
               isPartOf: { "@id": `${siteMetadata.url}/#website` },
               publisher: { "@id": `${siteMetadata.url}/#person` },
               mainEntity: { "@id": `${siteMetadata.url}/#person` },
@@ -84,37 +85,40 @@ function Blog() {
       />
       <section className="mx-auto max-w-7xl px-6 lg:px-10 pt-24">
         {/* Hero Card — Latest Article */}
-        {articles.length > 0 && (() => {
-          const hero = articles[0];
-          return (
-            <Link
-              to="/blog/$slug"
-              params={{ slug: hero.slug }}
-              className="group block rounded-2xl border border-hairline bg-card/40 hover:bg-secondary/30 p-8 md:p-12 mb-16 transition-all duration-500 ease-expo reveal-trigger cursor-pointer text-foreground hover:no-underline hover:shadow-lg hover:shadow-foreground/[0.03]"
-            >
-              <div className="flex items-center gap-3 mono-caps text-muted-foreground">
-                <span>{hero.index}</span>
-                <span>•</span>
-                <span>{hero.category}</span>
-                <span>•</span>
-                <span>{hero.date}</span>
-              </div>
-              <h2 className="mt-6 text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tighter leading-[1.05] group-hover:underline underline-offset-8 decoration-hairline">
-                {hero.title}
-              </h2>
-              <p className="mt-5 text-lg text-muted-foreground leading-relaxed max-w-3xl">
-                {hero.excerpt}
-              </p>
-              <div className="mt-8 flex items-center justify-between">
-                <div className="mono-caps flex items-center gap-1.5">
-                  <span>Read essay</span>
-                  <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1.5">→</span>
+        {articles.length > 0 &&
+          (() => {
+            const hero = articles[0];
+            return (
+              <Link
+                to="/blog/$slug"
+                params={{ slug: hero.slug }}
+                className="group block rounded-2xl border border-hairline bg-card/40 hover:bg-secondary/30 p-8 md:p-12 mb-16 transition-all duration-500 ease-expo reveal-trigger cursor-pointer text-foreground hover:no-underline hover:shadow-lg hover:shadow-foreground/[0.03]"
+              >
+                <div className="flex items-center gap-3 mono-caps text-muted-foreground">
+                  <span>{hero.index}</span>
+                  <span>•</span>
+                  <span>{hero.category}</span>
+                  <span>•</span>
+                  <span>{hero.date}</span>
                 </div>
-                <span className="mono-caps text-muted-foreground">{hero.readTime}</span>
-              </div>
-            </Link>
-          );
-        })()}
+                <h2 className="mt-6 text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tighter leading-[1.05] group-hover:underline underline-offset-8 decoration-hairline">
+                  {hero.title}
+                </h2>
+                <p className="mt-5 text-lg text-muted-foreground leading-relaxed max-w-3xl">
+                  {hero.excerpt}
+                </p>
+                <div className="mt-8 flex items-center justify-between">
+                  <div className="mono-caps flex items-center gap-1.5">
+                    <span>Read essay</span>
+                    <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1.5">
+                      →
+                    </span>
+                  </div>
+                  <span className="mono-caps text-muted-foreground">{hero.readTime}</span>
+                </div>
+              </Link>
+            );
+          })()}
 
         {/* Remaining Articles */}
         <div className="border-t hairline">
@@ -140,7 +144,9 @@ function Blog() {
                 </p>
                 <div className="mt-4 mono-caps flex items-center gap-1">
                   <span>Read essay</span>
-                  <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1">→</span>
+                  <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1">
+                    →
+                  </span>
                 </div>
               </div>
               <div className="col-span-12 md:col-span-2 md:text-right mono-caps text-muted-foreground">

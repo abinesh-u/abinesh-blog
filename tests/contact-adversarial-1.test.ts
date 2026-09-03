@@ -40,7 +40,9 @@ describe("Contact Page Redesign - Adversarial Test Suite", () => {
       expect(Array.isArray(headData.links)).toBe(true);
 
       // Verify necessary SEO tags are present
-      const metaNames = headData.meta.map((m: any) => m.name || m.property || (m.title ? "title" : ""));
+      const metaNames = headData.meta.map(
+        (m: any) => m.name || m.property || (m.title ? "title" : ""),
+      );
       expect(metaNames).toContain("title");
       expect(metaNames).toContain("description");
       expect(metaNames).toContain("og:title");
@@ -91,7 +93,7 @@ describe("Contact Page Redesign - Adversarial Test Suite", () => {
     expect(Component).toBeDefined();
     if (Component) {
       const html = renderToStaticMarkup(React.createElement(Component));
-      
+
       // Verify we have hover card styles
       expect(html).toContain("group-hover:opacity-100");
       expect(html).toContain("group-hover:max-h-40");
@@ -108,7 +110,7 @@ describe("Contact Page Redesign - Adversarial Test Suite", () => {
 
     // Extract SVG connector parameters
     expect(content).toContain('viewBox="0 0 600 64"');
-    
+
     // The branching lines are placed at:
     // Left: 100 (16.67% of 600)
     // Center: 300 (50.00% of 600)

@@ -1,6 +1,16 @@
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute } from "@tanstack/react-router";
 import { SiteShell } from "@/components/layout/site-shell";
-import { Mail, Linkedin, Github, Youtube, BookOpen, Code2, Instagram, Terminal, CornerDownLeft } from "lucide-react";
+import {
+  Mail,
+  Linkedin,
+  Github,
+  Youtube,
+  BookOpen,
+  Code2,
+  Instagram,
+  Terminal,
+  CornerDownLeft,
+} from "lucide-react";
 import { MediumIcon, XLogo } from "@/components/icons";
 import { siteMetadata } from "../lib/metadata";
 import { useState, useEffect, useRef } from "react";
@@ -124,16 +134,55 @@ const communicationNodes = [
 ];
 
 const ecosystemPlatforms = [
-  { name: "Medium", href: siteMetadata.socials.medium, icon: MediumIcon, handle: "@abinesh_ai", status: "INDEXED", type: "Articles" },
-  { name: "YouTube", href: siteMetadata.socials.youtube, icon: Youtube, handle: "@abinesh_ai", status: "ONLINE", type: "Videos" },
-  { name: "X / Twitter", href: siteMetadata.socials.x, icon: XLogo, handle: "@abinesh_ai", status: "ACTIVE", type: "Shortform" },
-  { name: "Dev.to", href: siteMetadata.socials.devto, icon: BookOpen, handle: "@abinesh_ai", status: "STABLE", type: "Technical" },
-  { name: "Google Dev", href: siteMetadata.socials.googleDev, icon: Code2, handle: "abineshu", status: "VERIFIED", type: "Profile" },
-  { name: "Instagram", href: siteMetadata.socials.instagram, icon: Instagram, handle: "@abinesh_ai", status: "ACTIVE", type: "Social" },
+  {
+    name: "Medium",
+    href: siteMetadata.socials.medium,
+    icon: MediumIcon,
+    handle: "@abinesh_ai",
+    status: "INDEXED",
+    type: "Articles",
+  },
+  {
+    name: "YouTube",
+    href: siteMetadata.socials.youtube,
+    icon: Youtube,
+    handle: "@abinesh_ai",
+    status: "ONLINE",
+    type: "Videos",
+  },
+  {
+    name: "X / Twitter",
+    href: siteMetadata.socials.x,
+    icon: XLogo,
+    handle: "@abinesh_ai",
+    status: "ACTIVE",
+    type: "Shortform",
+  },
+  {
+    name: "Dev.to",
+    href: siteMetadata.socials.devto,
+    icon: BookOpen,
+    handle: "@abinesh_ai",
+    status: "STABLE",
+    type: "Technical",
+  },
+  {
+    name: "Google Dev",
+    href: siteMetadata.socials.googleDev,
+    icon: Code2,
+    handle: "abineshu",
+    status: "VERIFIED",
+    type: "Profile",
+  },
+  {
+    name: "Instagram",
+    href: siteMetadata.socials.instagram,
+    icon: Instagram,
+    handle: "@abinesh_ai",
+    status: "ACTIVE",
+    type: "Social",
+  },
 ];
-
-
-
 
 const systemStats = [
   { label: "OPERATIONAL STATUS", value: "AVAILABLE FOR ADVISORY", code: "SYS_STATUS_OK" },
@@ -147,8 +196,6 @@ function getStatusColorClass(status: string): string {
   return `bg-${color} animate-pulse`;
 }
 
-
-
 function Contact() {
   const [activeCard, setActiveCard] = useState<string | null>(null);
   return (
@@ -156,11 +203,9 @@ function Contact() {
       <div className="w-full">
         {/* ── HERO ────────────────────────────────────────────────── */}
         <section className="relative border-b hairline overflow-hidden">
-
           <div aria-hidden className="absolute inset-0 dot-bg opacity-[0.04] pointer-events-none" />
 
           <div className="relative mx-auto max-w-7xl px-6 lg:px-10 pt-8 pb-24 mt-10 grid lg:grid-cols-12 gap-10 lg:gap-0 items-end">
-
             {/* LEFT — text column, About-page typography pattern */}
             <div className="col-span-12 lg:col-span-6 pb-20 flex flex-col justify-end opacity-0 animate-reveal [animation-delay:100ms]">
               <div className="flex items-center gap-4 mb-8">
@@ -175,7 +220,8 @@ function Contact() {
               </h1>
 
               <p className="mt-8 text-sm text-muted-foreground max-w-md leading-relaxed">
-                I am reachable for collaborations on agentic systems, advisory work on production AI infrastructure, writing and speaking.
+                I am reachable for collaborations on agentic systems, advisory work on production AI
+                infrastructure, writing and speaking.
               </p>
 
               <div className="mt-10 flex flex-wrap items-center gap-4">
@@ -189,13 +235,14 @@ function Contact() {
                 >
                   Send a Message →
                 </a>
-                <span className="font-mono text-[10px] tracking-wider text-foreground/35 uppercase">or scroll to explore channels ↓</span>
+                <span className="font-mono text-[10px] tracking-wider text-foreground/35 uppercase">
+                  or scroll to explore channels ↓
+                </span>
               </div>
             </div>
 
             {/* RIGHT — sticker + constellation animation */}
             <div className="col-span-12 lg:col-span-6 relative min-h-[460px] lg:min-h-[600px] flex items-end justify-center opacity-0 animate-reveal">
-
               {/* Constellation SVG — sits behind the sticker */}
               <svg
                 aria-hidden
@@ -237,40 +284,40 @@ function Contact() {
 
                 {/* Edges — staggered draw-fade */}
                 <g stroke="currentColor" strokeWidth="0.75">
-                  <line className="e1" x1="80"  y1="120" x2="210" y2="80"  />
-                  <line className="e2" x1="210" y1="80"  x2="370" y2="140" />
+                  <line className="e1" x1="80" y1="120" x2="210" y2="80" />
+                  <line className="e2" x1="210" y1="80" x2="370" y2="140" />
                   <line className="e3" x1="370" y1="140" x2="400" y2="270" />
                   <line className="e4" x1="400" y1="270" x2="300" y2="370" />
                   <line className="e5" x1="300" y1="370" x2="150" y2="340" />
-                  <line className="e6" x1="150" y1="340" x2="80"  y2="220" />
-                  <line className="e7" x1="80"  y1="220" x2="210" y2="80"  />
-                  <line className="e8" x1="210" y1="80"  x2="300" y2="370" />
+                  <line className="e6" x1="150" y1="340" x2="80" y2="220" />
+                  <line className="e7" x1="80" y1="220" x2="210" y2="80" />
+                  <line className="e8" x1="210" y1="80" x2="300" y2="370" />
                   <line className="e9" x1="370" y1="140" x2="150" y2="340" />
                 </g>
 
                 {/* Nodes */}
                 <g fill="currentColor">
-                  <circle className="np"  cx="80"  cy="120" />
-                  <circle className="nps" cx="210" cy="80"  />
-                  <circle className="np"  cx="370" cy="140" />
+                  <circle className="np" cx="80" cy="120" />
+                  <circle className="nps" cx="210" cy="80" />
+                  <circle className="np" cx="370" cy="140" />
                   <circle className="nps" cx="400" cy="270" />
-                  <circle className="np"  cx="300" cy="370" />
+                  <circle className="np" cx="300" cy="370" />
                   <circle className="nps" cx="150" cy="340" />
-                  <circle className="np"  cx="80"  cy="220" />
+                  <circle className="np" cx="80" cy="220" />
                   {/* Extra sparse nodes */}
                   <circle className="nps" cx="290" cy="180" />
-                  <circle className="np"  cx="180" cy="460" />
+                  <circle className="np" cx="180" cy="460" />
                   <circle className="nps" cx="390" cy="420" />
-                  <circle className="np"  cx="60"  cy="380" />
-                  <circle className="nps" cx="430" cy="90"  />
+                  <circle className="np" cx="60" cy="380" />
+                  <circle className="nps" cx="430" cy="90" />
                 </g>
 
                 {/* Faint static long-range edges */}
                 <g stroke="currentColor" strokeWidth="0.4" strokeOpacity="0.06">
-                  <line x1="80"  y1="120" x2="400" y2="270" />
-                  <line x1="210" y1="80"  x2="150" y2="340" />
-                  <line x1="80"  y1="220" x2="300" y2="370" />
-                  <line x1="370" y1="140" x2="80"  y2="380" />
+                  <line x1="80" y1="120" x2="400" y2="270" />
+                  <line x1="210" y1="80" x2="150" y2="340" />
+                  <line x1="80" y1="220" x2="300" y2="370" />
+                  <line x1="370" y1="140" x2="80" y2="380" />
                 </g>
               </svg>
 
@@ -283,13 +330,14 @@ function Contact() {
                 className="relative z-10 w-full max-w-[340px] lg:max-w-none h-[105%] lg:h-[120%] w-auto object-contain object-bottom select-none hover:scale-[1.02] transition-transform duration-500 ease-out drop-shadow-[0_16px_48px_rgba(0,0,0,0.12)]"
               />
             </div>
-
           </div>
         </section>
 
-
         {/* COMMUNICATION ARCHITECTURE (INTERACTIVE NETWORK TOPOLOGY) */}
-        <section id="channels" className="relative mx-auto max-w-7xl px-6 lg:px-10 py-16 border-t hairline bg-background/50">
+        <section
+          id="channels"
+          className="relative mx-auto max-w-7xl px-6 lg:px-10 py-16 border-t hairline bg-background/50"
+        >
           <div className="flex items-center gap-4 mb-10">
             <span className="mono-meta text-muted-foreground">06.1 / Communication Topology</span>
             <span className="h-px w-20 bg-foreground/15" />
@@ -297,20 +345,29 @@ function Contact() {
 
           <div className="relative border border-hairline/80 bg-background/30 backdrop-blur-[2px] rounded p-6 md:p-10 overflow-hidden select-none">
             <div className="absolute inset-0 dot-bg opacity-[0.03] pointer-events-none" />
-            
+
             <div className="flex flex-col items-center">
               {/* Top User Node */}
               <div className="relative z-10 p-4 border border-foreground/20 bg-background rounded-sm text-center min-w-[12rem] hover:border-foreground/45 transition-colors">
-                <div className="mono-caps text-foreground/40 text-[8px] mb-1">USER_NODE / SOURCE</div>
-                <div className="text-sm font-semibold tracking-tight text-foreground">Abinesh U</div>
+                <div className="mono-caps text-foreground/40 text-[8px] mb-1">
+                  USER_NODE / SOURCE
+                </div>
+                <div className="text-sm font-semibold tracking-tight text-foreground">
+                  Abinesh U
+                </div>
                 <div className="font-mono text-[9px] text-muted-foreground mt-0.5">AI ENGINEER</div>
               </div>
-              
+
               <div className="flex flex-col items-center w-full max-w-4xl mx-auto">
                 {/* Responsive SVG Connector */}
                 <div className="relative w-full h-16 my-2">
                   {/* Desktop horizontal branching spine */}
-                  <svg className="hidden md:block w-full h-full text-foreground/20 dark:text-foreground/10" viewBox="0 0 600 64" fill="none" preserveAspectRatio="none">
+                  <svg
+                    className="hidden md:block w-full h-full text-foreground/20 dark:text-foreground/10"
+                    viewBox="0 0 600 64"
+                    fill="none"
+                    preserveAspectRatio="none"
+                  >
                     <defs>
                       <style>{`
                         @keyframes flow-dash {
@@ -325,14 +382,32 @@ function Contact() {
                     </defs>
                     <line x1="300" y1="0" x2="300" y2="20" stroke="currentColor" strokeWidth="1" />
                     <line x1="100" y1="20" x2="500" y2="20" stroke="currentColor" strokeWidth="1" />
-                    
+
                     <line x1="100" y1="20" x2="100" y2="64" stroke="currentColor" strokeWidth="1" />
                     <line x1="300" y1="20" x2="300" y2="64" stroke="currentColor" strokeWidth="1" />
                     <line x1="500" y1="20" x2="500" y2="64" stroke="currentColor" strokeWidth="1" />
 
-                    <path d="M 300 0 L 300 20 L 100 20 L 100 64" stroke="currentColor" strokeWidth="1" strokeOpacity="0.4" className="connector-flow" />
-                    <path d="M 300 0 L 300 64" stroke="currentColor" strokeWidth="1" strokeOpacity="0.4" className="connector-flow" />
-                    <path d="M 300 0 L 300 20 L 500 20 L 500 64" stroke="currentColor" strokeWidth="1" strokeOpacity="0.4" className="connector-flow" />
+                    <path
+                      d="M 300 0 L 300 20 L 100 20 L 100 64"
+                      stroke="currentColor"
+                      strokeWidth="1"
+                      strokeOpacity="0.4"
+                      className="connector-flow"
+                    />
+                    <path
+                      d="M 300 0 L 300 64"
+                      stroke="currentColor"
+                      strokeWidth="1"
+                      strokeOpacity="0.4"
+                      className="connector-flow"
+                    />
+                    <path
+                      d="M 300 0 L 300 20 L 500 20 L 500 64"
+                      stroke="currentColor"
+                      strokeWidth="1"
+                      strokeOpacity="0.4"
+                      className="connector-flow"
+                    />
                   </svg>
                   {/* Mobile vertical line */}
                   <div className="md:hidden w-px h-16 bg-foreground/20 mx-auto" />
@@ -341,10 +416,12 @@ function Contact() {
                 {/* Target Columns */}
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-x-0 gap-y-6 md:gap-y-0 w-full mt-4 md:mt-0">
                   {communicationNodes.map((node, index) => (
-                    <div key={node.port} className="flex flex-col px-3 reveal-trigger" style={{ transitionDelay: `${index * 150}ms` }}>
-                      {index > 0 && (
-                        <div className="md:hidden w-px h-6 bg-foreground/15 mx-auto" />
-                      )}
+                    <div
+                      key={node.port}
+                      className="flex flex-col px-3 reveal-trigger"
+                      style={{ transitionDelay: `${index * 150}ms` }}
+                    >
+                      {index > 0 && <div className="md:hidden w-px h-6 bg-foreground/15 mx-auto" />}
                       <a
                         href={node.href}
                         target={node.href.startsWith("http") ? "_blank" : undefined}
@@ -353,7 +430,8 @@ function Contact() {
                         onClick={(e) => {
                           if (node.port === "01") {
                             e.preventDefault();
-                            window.location.href = "mailto:" + atob("YWJpbmVzaC5haS5tbEBnbWFpbC5jb20=");
+                            window.location.href =
+                              "mailto:" + atob("YWJpbmVzaC5haS5tbEBnbWFpbC5jb20=");
                           } else if (typeof window !== "undefined" && window.innerWidth < 768) {
                             if (activeCard !== node.port) {
                               e.preventDefault();
@@ -364,7 +442,8 @@ function Contact() {
                         onTouchStart={(e) => {
                           if (node.port === "01") {
                             e.preventDefault();
-                            window.location.href = "mailto:" + atob("YWJpbmVzaC5haS5tbEBnbWFpbC5jb20=");
+                            window.location.href =
+                              "mailto:" + atob("YWJpbmVzaC5haS5tbEBnbWFpbC5jb20=");
                           } else if (typeof window !== "undefined" && window.innerWidth < 768) {
                             if (activeCard !== node.port) {
                               e.preventDefault();
@@ -374,16 +453,24 @@ function Contact() {
                         }}
                       >
                         <div className="flex items-center justify-between mb-4">
-                          <span className="font-mono text-[9px] text-foreground/45 font-semibold">PORT / ch_{node.port}</span>
+                          <span className="font-mono text-[9px] text-foreground/45 font-semibold">
+                            PORT / ch_{node.port}
+                          </span>
                           <span className="flex items-center gap-1.5 font-mono text-[9px] text-foreground/40 font-semibold">
-                            <span className={`status-indicator h-1.5 w-1.5 rounded-full ${node.statusBg}`} />
+                            <span
+                              className={`status-indicator h-1.5 w-1.5 rounded-full ${node.statusBg}`}
+                            />
                             {node.status}
                           </span>
                         </div>
 
                         <div className="flex items-center gap-3">
-                          <node.icon className={`w-4 h-4 text-foreground/50 ${node.accentColor} transition-colors stroke-[1.5]`} />
-                          <span className={`font-semibold tracking-tight text-sm text-foreground/75 ${node.accentColor} transition-colors`}>
+                          <node.icon
+                            className={`w-4 h-4 text-foreground/50 ${node.accentColor} transition-colors stroke-[1.5]`}
+                          />
+                          <span
+                            className={`font-semibold tracking-tight text-sm text-foreground/75 ${node.accentColor} transition-colors`}
+                          >
                             {node.label}
                           </span>
                         </div>
@@ -393,7 +480,9 @@ function Contact() {
                         </div>
 
                         {/* Interactive Slide-down Metadata Card */}
-                        <div className={`mt-4 pt-3 border-t border-foreground/5 space-y-2 opacity-0 max-h-0 overflow-hidden group-hover:opacity-100 group-hover:max-h-40 group-focus-within:opacity-100 group-focus-within:max-h-40 transition-all duration-500 ease-in-out ${activeCard === node.port ? "opacity-100 max-h-40" : ""}`}>
+                        <div
+                          className={`mt-4 pt-3 border-t border-foreground/5 space-y-2 opacity-0 max-h-0 overflow-hidden group-hover:opacity-100 group-hover:max-h-40 group-focus-within:opacity-100 group-focus-within:max-h-40 transition-all duration-500 ease-in-out ${activeCard === node.port ? "opacity-100 max-h-40" : ""}`}
+                        >
                           <div className="flex justify-between font-mono text-[9px]">
                             <span className="text-foreground/40">PROTOCOL</span>
                             <span className="text-foreground/80">{node.protocol}</span>
@@ -406,7 +495,9 @@ function Contact() {
                             <span className="text-foreground/40">LATENCY</span>
                             <span className="text-foreground/80">{node.latency}</span>
                           </div>
-                          <div className={`text-right font-mono text-[9px] font-bold ${node.accentColor} pt-1`}>
+                          <div
+                            className={`text-right font-mono text-[9px] font-bold ${node.accentColor} pt-1`}
+                          >
                             {node.action}
                           </div>
                         </div>
@@ -430,15 +521,28 @@ function Contact() {
 
             <div className="relative border border-hairline/80 bg-background/30 backdrop-blur-[2px] rounded p-6 md:p-8 overflow-hidden select-none">
               <div className="absolute inset-0 dot-bg opacity-[0.03] pointer-events-none" />
-              
+
               {/* Architectural Mesh Vectors in Background */}
               <div className="absolute inset-0 pointer-events-none hidden md:block">
-                <svg className="w-full h-full text-foreground/10" viewBox="0 0 600 300" fill="none" preserveAspectRatio="none">
-                  <line x1="80" y1="150" x2="520" y2="150" stroke="currentColor" strokeWidth="1" strokeDasharray="2 2" />
+                <svg
+                  className="w-full h-full text-foreground/10"
+                  viewBox="0 0 600 300"
+                  fill="none"
+                  preserveAspectRatio="none"
+                >
+                  <line
+                    x1="80"
+                    y1="150"
+                    x2="520"
+                    y2="150"
+                    stroke="currentColor"
+                    strokeWidth="1"
+                    strokeDasharray="2 2"
+                  />
                   <line x1="150" y1="50" x2="150" y2="250" stroke="currentColor" strokeWidth="1" />
                   <line x1="300" y1="50" x2="300" y2="250" stroke="currentColor" strokeWidth="1" />
                   <line x1="450" y1="50" x2="450" y2="250" stroke="currentColor" strokeWidth="1" />
-                  
+
                   <circle cx="150" cy="150" r="3.5" fill="currentColor" />
                   <circle cx="300" cy="150" r="3.5" fill="currentColor" />
                   <circle cx="450" cy="150" r="3.5" fill="currentColor" />
@@ -457,7 +561,9 @@ function Contact() {
                     style={{ transitionDelay: `${i * 80}ms` }}
                   >
                     <div className="flex items-center justify-between mb-3">
-                      <span className="font-mono text-[8px] text-foreground/45 uppercase tracking-wider font-semibold">{plat.type}</span>
+                      <span className="font-mono text-[8px] text-foreground/45 uppercase tracking-wider font-semibold">
+                        {plat.type}
+                      </span>
                       <plat.icon className="w-3.5 h-3.5 text-foreground/50 group-hover:text-foreground transition-colors stroke-[1.5]" />
                     </div>
                     <span className="font-semibold text-xs text-foreground/75 group-hover:text-foreground transition-colors">
@@ -467,7 +573,9 @@ function Contact() {
                     <div className="mt-3 pt-2 border-t border-foreground/5 flex justify-between font-mono text-[8px] text-foreground/45 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                       <span>{plat.handle}</span>
                       <span className="flex items-center gap-1.5 text-[7px] text-emerald-500 font-bold">
-                        <span className={`status-indicator h-1 w-1 rounded-full ${getStatusColorClass(plat.status)}`} />
+                        <span
+                          className={`status-indicator h-1 w-1 rounded-full ${getStatusColorClass(plat.status)}`}
+                        />
                         {plat.status}
                       </span>
                     </div>
@@ -497,16 +605,24 @@ function Contact() {
 
           <div className="border border-hairline bg-background/40 backdrop-blur-[2px] p-6 rounded relative overflow-hidden group hover:border-foreground/20 transition-all duration-300">
             <div className="flex items-center justify-between mb-6 pb-2 border-b border-foreground/5">
-              <span className="font-mono text-[8px] font-bold tracking-[0.2em] text-foreground/35 select-none">SYSTEM_TELEMETRY_06</span>
+              <span className="font-mono text-[8px] font-bold tracking-[0.2em] text-foreground/35 select-none">
+                SYSTEM_TELEMETRY_06
+              </span>
               <span className="w-1.5 h-1.5 border border-foreground/20 bg-background group-hover:bg-foreground/45 transition-colors" />
             </div>
-            
+
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 font-mono">
               {systemStats.map((stat) => (
                 <div key={stat.label} className="space-y-2">
-                  <span className="text-foreground/40 uppercase tracking-wider block text-[8px] font-bold select-none">{stat.label}</span>
-                  <span className="block text-xs font-semibold text-foreground/80 tracking-tight">{stat.value}</span>
-                  <span className="block text-[7px] text-foreground/30 select-none">{stat.code}</span>
+                  <span className="text-foreground/40 uppercase tracking-wider block text-[8px] font-bold select-none">
+                    {stat.label}
+                  </span>
+                  <span className="block text-xs font-semibold text-foreground/80 tracking-tight">
+                    {stat.value}
+                  </span>
+                  <span className="block text-[7px] text-foreground/30 select-none">
+                    {stat.code}
+                  </span>
                 </div>
               ))}
             </div>

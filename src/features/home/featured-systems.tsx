@@ -26,15 +26,22 @@ export function FeaturedSystems() {
             </p>
             <div className="mt-8 mono-meta flex items-center gap-1">
               <span>Read breakdown</span>
-              <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1">→</span>
+              <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1">
+                →
+              </span>
             </div>
           </Link>
         ))}
       </div>
       <div className="mt-6 text-right">
-        <Link to="/systems" className="mono-caps hover:underline underline-offset-4 inline-flex items-center gap-1 group">
+        <Link
+          to="/systems"
+          className="mono-caps hover:underline underline-offset-4 inline-flex items-center gap-1 group"
+        >
           <span>View all systems</span>
-          <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1">→</span>
+          <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1">
+            →
+          </span>
         </Link>
       </div>
     </section>

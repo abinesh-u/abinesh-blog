@@ -14,6 +14,7 @@ Compiled from the repository. Scope: real content only — page copy, blog posts
 - **Knows about:** AI Engineering, Agentic AI, Multi-Agent Systems, AI Architecture, AI Infrastructure, Production AI, Context Engineering
 
 **Socials:**
+
 - LinkedIn: https://www.linkedin.com/in/abineshu/
 - GitHub: https://github.com/abinesh-u
 - Medium: https://medium.com/@abinesh_ai
@@ -31,6 +32,7 @@ Compiled from the repository. Scope: real content only — page copy, blog posts
 ## 2. Home page (`/`)
 
 **Hero:**
+
 - Eyebrow: `01 / Design · Build · Scale`
 - H1: "Designing Intelligent Systems." (word-by-word reveal animation)
 - Byline: "Abinesh U — AI Engineer"
@@ -42,11 +44,13 @@ Compiled from the repository. Scope: real content only — page copy, blog posts
 **Sections (in order):** Featured Projects → Featured Systems → Latest Articles → Current Focus → Closing CTA
 
 **Current focus (3 cards):**
+
 1. Memory-first agent design — "Treating episodic and semantic memory as the core architecture, not a bolt-on."
 2. Evaluation as infrastructure — "Continuous eval harnesses that run with every change, not just at launch."
 3. Context engineering — "Designing the information environment an agent operates inside — instructions, retrieval, tools, state."
 
 **Closing CTA:**
+
 - Heading: "Let's build something worth documenting."
 - Body: "Whether it's a system architecture review, a writing collaboration, or an idea you want to stress-test — I'm reachable."
 - CTAs: "Get in touch" → `/contact`, "Explore systems" → `/systems`
@@ -58,12 +62,14 @@ Compiled from the repository. Scope: real content only — page copy, blog posts
 ## 3. About page (`/about`)
 
 **Hero:**
+
 - Eyebrow: `01 / Who is Abinesh U`
 - H1: "About Abinesh U."
 - Intro: "I'm an AI engineer focused on designing agentic AI systems, multi-agent architectures, and production AI infrastructure." / "I build, experiment, and document the engineering behind intelligent systems."
 - Social row: LinkedIn, GitHub, Medium, X, YouTube
 
 **Identity overview ("Who is Abinesh U?"):**
+
 > Abinesh U is an AI Engineer and Systems Architect specializing in the design, orchestration, and deployment of intelligent systems. His core expertise lies in Agentic AI and Multi-Agent Systems, focusing on the architectural frameworks required to move large language models from experimental notebooks into robust, deterministic production environments.
 >
 > Rather than treating artificial intelligence merely as an API integration, Abinesh approaches it as a rigorous systems engineering discipline. His work in AI Architecture encompasses building complex state machines, establishing persistent memory layers, and developing sophisticated Context Engineering pipelines. He designs the underlying AI Infrastructure that allows autonomous agents to execute long-horizon goals reliably.
@@ -75,6 +81,7 @@ Compiled from the repository. Scope: real content only — page copy, blog posts
 **Current focus (bulleted):** Agent Memory & Long-term Context · Multi-Agent Collaboration Patterns · Model Context Protocol (MCP) · Evaluation as a First-Class System · Production AI Observability → CTA to `/systems`
 
 **Journey (4-phase timeline):**
+
 1. **Data Analyst** — "Foundations in analysis, SQL, product telemetry data, and insights." Stack: SQL · BI · Python · Git
 2. **Data Science** — "Applied predictive modeling, statistical modeling, and ML system prototyping." Stack: Python · Scikit-Learn · Pandas · Stats
 3. **AI Engineering** — "Designing model serving infra, deployment pipelines, and MLOps workflows." Stack: Docker · FastAPI · PyTorch · MLOps
@@ -86,14 +93,14 @@ Compiled from the repository. Scope: real content only — page copy, blog posts
 
 Header: "Architecture, broken down." — "A living index of the systems I study, build and document — from multi-agent coordination to production reliability patterns. Each track is a vertical of related breakdowns."
 
-| Index | Title | Description | Entries |
-|---|---|---|---|
-| SYS-01 | Multi-Agent Systems | Coordinating specialised agents through orchestrators, planners and shared state. Patterns for delegation, conflict resolution and handoffs. | 8 |
-| SYS-02 | Agent Memory Systems | Short-term working memory, episodic recall, vector-based semantic memory and long-horizon context compression strategies. | 6 |
-| SYS-03 | RAG Architectures | From naive retrieval to hybrid, agentic and graph RAG. Choosing the right retrieval substrate for your domain. | 7 |
-| SYS-04 | MCP Architectures | Model Context Protocol patterns for tool servers, resource exposure and cross-process agent capability sharing. | 4 |
-| SYS-05 | AI Evaluation Systems | Offline and online evaluation pipelines, LLM-as-judge designs, regression suites, traces and continuous quality measurement. | 5 |
-| SYS-06 | Production AI Patterns | Reliability, cost control, observability, guardrails, fallbacks and the operational shape of AI systems in production. | 9 |
+| Index  | Title                  | Description                                                                                                                                  | Entries |
+| ------ | ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
+| SYS-01 | Multi-Agent Systems    | Coordinating specialised agents through orchestrators, planners and shared state. Patterns for delegation, conflict resolution and handoffs. | 8       |
+| SYS-02 | Agent Memory Systems   | Short-term working memory, episodic recall, vector-based semantic memory and long-horizon context compression strategies.                    | 6       |
+| SYS-03 | RAG Architectures      | From naive retrieval to hybrid, agentic and graph RAG. Choosing the right retrieval substrate for your domain.                               | 7       |
+| SYS-04 | MCP Architectures      | Model Context Protocol patterns for tool servers, resource exposure and cross-process agent capability sharing.                              | 4       |
+| SYS-05 | AI Evaluation Systems  | Offline and online evaluation pipelines, LLM-as-judge designs, regression suites, traces and continuous quality measurement.                 | 5       |
+| SYS-06 | Production AI Patterns | Reliability, cost control, observability, guardrails, fallbacks and the operational shape of AI systems in production.                       | 9       |
 
 ---
 
@@ -102,6 +109,7 @@ Header: "Architecture, broken down." — "A living index of the systems I study,
 Header: "Architecture case studies." — "Production-grade AI systems documented in the style of an engineering design review — problem, architecture, tradeoffs, capabilities and lessons learned."
 
 ### PRJ-01 — Hermes (2026)
+
 **Subtitle:** Real-Time Voice Intelligence Platform
 **Repo:** github.com/abinesh-u/Hermes_AI
 **Abstract:** A low-latency orchestration platform that transforms live speech into reliable AI conversations through streaming speech recognition, agentic reasoning, retrieval, and neural speech synthesis.
@@ -113,6 +121,7 @@ Header: "Architecture case studies." — "Production-grade AI systems documented
 **Lessons:** Real-time conversational AI is fundamentally an orchestration challenge. Keeping speech, reasoning, retrieval and synthesis loosely coupled produces systems that are easier to evolve, observe and scale.
 
 ### PRJ-02 — Athena (2026)
+
 **Subtitle:** Enterprise Retrieval Intelligence Platform
 **Repo:** github.com/abinesh-u/athena-ai
 **Abstract:** A production-oriented retrieval platform designed for trustworthy enterprise knowledge access through optimized search, reranking, vector search and permission-aware retrieval.
@@ -124,6 +133,7 @@ Header: "Architecture case studies." — "Production-grade AI systems documented
 **Lessons:** Retrieval quality depends far more on disciplined retrieval pipelines than increasingly larger language models. Well-curated context consistently produces better reasoning.
 
 ### PRJ-03 — Aegis (2026)
+
 **Subtitle:** Trust & Decision Intelligence System
 **Repo:** github.com/abinesh-u/AegisAI
 **Abstract:** An enterprise AI governance platform focused on explainable reasoning, calibrated confidence estimation and policy-aware decision validation.
@@ -150,12 +160,14 @@ Header: "Architecture case studies." — "Production-grade AI systems documented
 **Ecosystem platforms:** Medium (@abinesh_ai, Articles), YouTube (@abinesh_ai, Videos), X/Twitter (@abinesh_ai, Shortform), Dev.to (@abinesh_ai, Technical), Google Dev (abineshu, Profile), Instagram (@abinesh_ai, Social)
 
 **System diagnostics panel:**
+
 - Operational status: Available for advisory
 - Timezone/region: IST (UTC+5:30) / Bengaluru, IN
 - Response latency: 98% / < 24 hours
 - Primary gateway: LinkedIn / Email
 
 **Terminal easter egg:** an interactive fake terminal (`agent@abinesh.blog:~$`) supporting commands like `help`, `about`, `status`, `stack`, `projects`, `systems`, `architecture`, `blog`, `contact`, `availability`, `location`, `resume`, `github`, `linkedin`, `vision`, `whoami`, `fortune`, `sudo hire`. Sample outputs:
+
 - `whoami` → "Abinesh U / AI Engineer / Designing intelligent systems that think before they act."
 - `stack` → Languages: Python, TypeScript. Frameworks: LangGraph, FastAPI, PydanticAI, OpenAI SDK. Vector DB: Qdrant. Databases: PostgreSQL, Redis. Infra: Docker, Vercel, GPU Runtime.
 - `location` → "BENGALURU, IN"
@@ -164,16 +176,16 @@ Header: "Architecture case studies." — "Production-grade AI systems documented
 
 ## 7. Blog index (`src/lib/content.ts` — `articles`)
 
-| Index | Title | Date | Read time | Category |
-|---|---|---|---|---|
-| ART-12 | Agent Observability: Designing Systems You Can Debug, Trust, and Improve | Jul 2026 | 13 min | Production |
-| ART-11 | Graph Engineering: Designing Agent Systems That Coordinate | Jul 2026 | 14 min | Architecture |
-| ART-10 | Loop Engineering: Designing Agent Loops That Converge | Jul 2026 | 14 min | Architecture |
-| ART-09 | Harness Engineering: The Missing Reliability Layer in Agentic AI Systems | Jul 2026 | 15 min | Architecture |
-| ART-08 | The Shape of Agentic Systems | Jun 2026 | 12 min | Architecture |
-| ART-07 | Memory Is the System | May 2026 | 9 min | Memory |
-| ART-06 | RAG Is a Retrieval Problem, Not a Generation Problem | Apr 2026 | 7 min | RAG |
-| ART-05 | Evals as Product Engineering | Mar 2026 | 10 min | Evaluation |
+| Index  | Title                                                                    | Date     | Read time | Category     |
+| ------ | ------------------------------------------------------------------------ | -------- | --------- | ------------ |
+| ART-12 | Agent Observability: Designing Systems You Can Debug, Trust, and Improve | Jul 2026 | 13 min    | Production   |
+| ART-11 | Graph Engineering: Designing Agent Systems That Coordinate               | Jul 2026 | 14 min    | Architecture |
+| ART-10 | Loop Engineering: Designing Agent Loops That Converge                    | Jul 2026 | 14 min    | Architecture |
+| ART-09 | Harness Engineering: The Missing Reliability Layer in Agentic AI Systems | Jul 2026 | 15 min    | Architecture |
+| ART-08 | The Shape of Agentic Systems                                             | Jun 2026 | 12 min    | Architecture |
+| ART-07 | Memory Is the System                                                     | May 2026 | 9 min     | Memory       |
+| ART-06 | RAG Is a Retrieval Problem, Not a Generation Problem                     | Apr 2026 | 7 min     | RAG          |
+| ART-05 | Evals as Product Engineering                                             | Mar 2026 | 10 min    | Evaluation   |
 
 Note: only ART-09 through ART-12 have full Markdown source in `src/content/blog/`; ART-05 through ART-08 exist only as index entries (no source file found in the repo).
 
@@ -182,7 +194,8 @@ Note: only ART-09 through ART-12 have full Markdown source in `src/content/blog/
 ## 8. Full blog post text
 
 ### 8.1 Agent Observability: Designing Systems You Can Debug, Trust, and Improve
-*(`src/content/blog/agent-observability.md`)*
+
+_(`src/content/blog/agent-observability.md`)_
 
 An agent says it fixed the issue. The API returned `200`. No exception was thrown. The dashboard says latency is normal.
 
@@ -221,7 +234,8 @@ Sources cited: OpenTelemetry's GenAI observability guide, OpenTelemetry's GenAI 
 ---
 
 ### 8.2 Graph Engineering: Designing Agent Systems That Coordinate
-*(`src/content/blog/graph-engineering.md`)*
+
+_(`src/content/blog/graph-engineering.md`)_
 
 One agent can fix a bounded problem. Several agents can still leave a human doing the most consequential work: deciding what starts next, which output is trustworthy, what state crosses a handoff, and when a failure should stop rather than retry. That is the coordination gap.
 
@@ -234,6 +248,7 @@ Graphs don't replace loops — a loop is a directed graph with a cycle, and prod
 **1. The Problem Is Not More Agents. It Is More Relationships.** — As systems add researchers, implementers, reviewers, security checks, deployment gates, and human approvers, the label "multi-agent" hides real engineering questions: what does the reviewer receive, can it send work back, who resolves disagreement, which data is shared vs. immutable. These are graph questions, not prompt questions.
 
 **2. A Precise Vocabulary:**
+
 - **Agent** — a probabilistic actor that proposes actions
 - **Node** — any work unit: agent, deterministic function, evaluator, or human gate
 - **Loop** — a bounded feedback cycle with goal, evidence, budget, stop rule
@@ -253,19 +268,22 @@ budget: one branch, 30 minutes, no deploy permission
 ```
 
 **4. The Five Objects to Design:**
+
 - **4.1 Node boundary** — each node owns one coherent responsibility; avoid vague role names like "planner/worker/critic" — ground boundaries in a real artifact and permission.
 - **4.2 State schema** — the central design problem is shared state, not the model. Use a typed schema separating facts, proposals, decisions, artifacts, budgets. An append-only evidence ledger is often safer than mutable shared memory.
 - **4.3 Edge contract** — define preconditions explicitly; treat an agent's "done" as a proposed transition, never proof.
-- **4.4 Routing policy** — success, retry, return, fan-out, join, escalate, stop. Retries need *new* evidence — repeating the same prompt against the same failure is a billing mechanism, not self-correction.
+- **4.4 Routing policy** — success, retry, return, fan-out, join, escalate, stop. Retries need _new_ evidence — repeating the same prompt against the same failure is a billing mechanism, not self-correction.
 - **4.5 Authority and escalation** — topology doesn't create permission. Every graph needs a Governor answering: who owns acceptance criteria, which nodes may modify which artifacts, who can invalidate a result, who resolves conflicts.
 
 **5. A Reference Graph for Software Delivery:**
+
 ```
 Intake → Triage → Investigate → Implement ⇄ Test/repair → Independent verification
                                     (evidence gap loops back)
                                           ├── pass → Review → merge gate → done
                                           └── risk or conflict → human governor
 ```
+
 Independent verification is a separate node because it has different incentive/authority — the node that generated a result shouldn't be the only one accepting it.
 
 **6. Failure Modes a Graph Must Prevent:** Ambiguous ownership, shared-state race, context leakage, invalid join, circular delegation, consensus theatre, unbounded fan-out — each with a corresponding design response (single governor, versioned state, provenance separation, join preconditions, evidence-bound retries, independent checks, concurrency limits).
@@ -279,7 +297,8 @@ Independent verification is a separate node because it has different incentive/a
 ---
 
 ### 8.3 Harness Engineering: The Missing Reliability Layer in Agentic AI Systems
-*(`src/content/blog/harness-engineering.md`)*
+
+_(`src/content/blog/harness-engineering.md`)_
 
 **1. The Reliability Gap** — Modern agentic systems rarely fail because the model is unintelligent; they fail because nothing governs how that intelligence interacts with real software. Prompt engineering improves reasoning, not execution — you can't prompt your way out of a network timeout or malformed API request. To deploy autonomous agents at scale, stop optimizing the model's inputs and start governing its execution environment.
 
@@ -287,18 +306,19 @@ Independent verification is a separate node because it has different incentive/a
 
 **3. What is Harness Engineering?** — The discipline of designing deterministic runtime systems around probabilistic AI models. It treats the model not as a trusted executor but as an untrusted, variable component requiring strict containment. Core architecture: strict separation of reasoning (stateless planner, proposes actions only) and execution (a deterministic software layer that validates, sandboxes, and executes).
 
-| Feature | Prompt Engineering | Harness Engineering |
-|---|---|---|
-| Control Mechanism | Natural language instructions | Deterministic code boundaries |
-| Execution Phase | Pre-inference | Post-inference (runtime intercepts) |
-| Failure Handling | Prompt adjustments & retries | Circuit breakers & state rollbacks |
-| Security Posture | Vulnerable to prompt injection | Isolated sandboxing & HITL gates |
-| State Management | Relies on LLM attention span | Explicit persistence checkpointers |
+| Feature           | Prompt Engineering             | Harness Engineering                 |
+| ----------------- | ------------------------------ | ----------------------------------- |
+| Control Mechanism | Natural language instructions  | Deterministic code boundaries       |
+| Execution Phase   | Pre-inference                  | Post-inference (runtime intercepts) |
+| Failure Handling  | Prompt adjustments & retries   | Circuit breakers & state rollbacks  |
+| Security Posture  | Vulnerable to prompt injection | Isolated sandboxing & HITL gates    |
+| State Management  | Relies on LLM attention span   | Explicit persistence checkpointers  |
 
 > Key insight: Prompt Engineering influences reasoning. Harness Engineering governs execution.
 > Core principle: The goal is not deterministic models. The goal is deterministic systems.
 
 **4. Reference Architecture — Seven-Layer Agentic AI Runtime Harness:**
+
 1. **Input Guardrail** — blocks prompt injections, jailbreaks, policy violations before the model sees input.
 2. **Context & Memory Manager** — assembles token-efficient prompt payload; prunes stale outputs, summarizes history.
 3. **LLM Reasoning Core** — stateless, isolated reasoning engine; output is a proposal, never a direct command.
@@ -318,7 +338,8 @@ Independent verification is a separate node because it has different incentive/a
 ---
 
 ### 8.4 Loop Engineering: Designing Agent Loops That Converge
-*(`src/content/blog/loop-engineering.md`)*
+
+_(`src/content/blog/loop-engineering.md`)_
 
 An agent can report "done" while the test is still red. It can retry the same failed action, consume its budget, and leave no durable explanation of what happened. In production, those are loop failures — not merely prompt failures.
 
@@ -326,14 +347,15 @@ An agent can report "done" while the test is still red. It can retry the same fa
 
 **2. Not Just "Put the Agent in a While Loop"** — An agent already loops internally (read context → choose action → call tool → observe → repeat). Loop engineering operates one level above:
 
-| Layer | Primary question | Typical output |
-|---|---|---|
-| Prompt engineering | What should the model do in this turn? | An instruction |
-| Context engineering | What should the model see? | A focused context package |
-| Harness engineering | How should one run execute safely? | Tools, permissions, checks, recovery |
-| Loop engineering | How should repeated work move toward a verified outcome? | Triggers, state, verification, budgets, terminal states |
+| Layer               | Primary question                                         | Typical output                                          |
+| ------------------- | -------------------------------------------------------- | ------------------------------------------------------- |
+| Prompt engineering  | What should the model do in this turn?                   | An instruction                                          |
+| Context engineering | What should the model see?                               | A focused context package                               |
+| Harness engineering | How should one run execute safely?                       | Tools, permissions, checks, recovery                    |
+| Loop engineering    | How should repeated work move toward a verified outcome? | Triggers, state, verification, budgets, terminal states |
 
 **3. The Anatomy of a Production Loop** — A small state machine:
+
 ```
 Discover → Handoff → Execute → Observe → Verify
     ↑                                  ↓
@@ -365,6 +387,7 @@ Further reading cited: Anthropic's "Building effective agents," OpenAI's "A prac
 ## 9. Drafts (`drafts/`)
 
 ### 9.1 `graph-engineering-research.md` — research brief for the graph-engineering post
+
 - Research date: July 27, 2026
 - Working thesis: "Graph engineering is the design of the coordination topology around agent work: the nodes that act, the typed state and authority that move between them, and the edges that permit, block, branch, join, retry, or escalate work. It extends loop engineering; it does not replace it."
 - Recommended title: "Graph Engineering: Designing Agent Systems That Coordinate" (alt: "Graph Engineering: When One Agent Loop Is Not Enough")
@@ -373,6 +396,7 @@ Further reading cited: Anthropic's "Building effective agents," OpenAI's "A prac
 - Drafting note: lead with an operational failure (three competent agents generating incompatible work because no node owns the decision), not a taxonomy; position as a companion piece to `/blog/loop-engineering`.
 
 ### 9.2 `loop-engineering-linkedin.md` — condensed LinkedIn-style version of the loop engineering post
+
 Shorter rewrite of the same seven-stage loop framework (Discover, Handoff, Execute, Observe, Verify, Persist, Decide) with placeholders for three images (`loop-engineering-hero.png`, `loop-engineering-core-loop.png`, `loop-engineering-ci-loop.png`) and a condensed CI-failure walkthrough and closing "test for a useful loop" checklist. Ends with the same closing thought: "The goal is not an agent that never makes a mistake... Design the trigger. Bound the handoff. Verify the artifact. Persist the evidence. Escalate before the risk becomes irreversible."
 
 ---
@@ -380,15 +404,19 @@ Shorter rewrite of the same seven-stage loop framework (Discover, Handoff, Execu
 ## 10. Docs
 
 ### 10.1 Root `README.md`
+
 Current version already documents: stack (React 19, TanStack Start, TypeScript, Tailwind v4 + Radix, Bun, Vite 8), quick start (`bun install`, `bun dev`), scripts table, repo structure, key features (SEO/JSON-LD, RSS/sitemap, contact form hardening, interactive topology visuals), blog-authoring instructions, contributing note, license (proprietary, © 2026 Abinesh U).
 
 ### 10.2 `AGENTS.md`
+
 Git hygiene only: no rewriting published history on the connected branch (no force-push, rebase, amend, or squash of already-pushed commits); keep the branch in a working state.
 
 ### 10.3 `src/routes/README.md`
+
 TanStack Start uses file-based routing. Every `.tsx` file in `src/routes/` is a route. Do not create `src/pages/`, `_app/index.tsx`, or `app/layout.tsx` (Next.js/Remix conventions). Only root layout is `__root.tsx`. Convention table: `index.tsx` → `/`, `about.tsx` → `/about`, `users/index.tsx` → `/users`, `users/$id.tsx` → `/users/:id`, `posts/{-$category}.tsx` → optional segment, `files/$.tsx` → splat (`_splat` param), `_layout.tsx` → layout route, `__root.tsx` → app shell. `routeTree.gen.ts` is auto-generated — don't hand-edit.
 
 ### 10.4 `public/llms.txt`
+
 LLM-facing site summary: "Abinesh U — AI Engineer... Portfolio, systems architecture notes, and multi-agent orchestration projects." Lists core navigation (Home, About, Systems, Projects, Blog, Contact), key projects (Hermes, Athena, Aegis with one-line descriptions and stacks), core systems/frameworks (Multi-Agent Orchestration, Agent Memory Architectures, MCP, Production Evals), and all six published articles with one-line summaries and links.
 
 ---

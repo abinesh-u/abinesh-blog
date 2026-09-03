@@ -8,7 +8,7 @@ Those are observability questions.
 
 **Agent observability is the discipline of producing enough evidence to reconstruct and assess autonomous work:** the task an agent received, the state it saw, the decisions and tool calls it made, the results it observed, the side effects it caused, and the proof required to accept the outcome.
 
-It is not a transcript by another name. It is not a collection of token charts. And it is not an invitation to record private reasoning. It is an engineering record that lets an operator answer four questions: *what happened, why did it happen, was it acceptable, and what should change next?*
+It is not a transcript by another name. It is not a collection of token charts. And it is not an invitation to record private reasoning. It is an engineering record that lets an operator answer four questions: _what happened, why did it happen, was it acceptable, and what should change next?_
 
 This is the operating layer that follows harness, loop, and graph engineering. A harness constrains one run. A loop makes a unit of work converge. A graph coordinates several units of work. Observability makes the resulting system inspectable after it has met a real environment.
 
@@ -20,13 +20,13 @@ They are not sufficient.
 
 An agent can fail while all conventional service indicators are green. It may retrieve an obsolete policy, choose the wrong tool, overrun its budget in a retry cycle, or report a task complete without independent verification. The request may be fast, the tool call may be valid, and the final answer may sound excellent. The outcome can still be wrong.
 
-| Conventional service observability | Agent observability |
-| --- | --- |
-| Did the service run? | Did the agent complete the job responsibly? |
-| Request rate, errors, latency, CPU | Outcome, trajectory, evidence, side effects, and cost |
+| Conventional service observability    | Agent observability                                                          |
+| ------------------------------------- | ---------------------------------------------------------------------------- |
+| Did the service run?                  | Did the agent complete the job responsibly?                                  |
+| Request rate, errors, latency, CPU    | Outcome, trajectory, evidence, side effects, and cost                        |
 | A stack trace identifies failing code | A trace explains dynamic choices across models, tools, retrieval, and humans |
-| Failure is often explicit | Failure can be plausible, unsafe, incomplete, or unverified |
-| A request is usually the key unit | The key unit may be a run, end-to-end trace, or multi-turn thread |
+| Failure is often explicit             | Failure can be plausible, unsafe, incomplete, or unverified                  |
+| A request is usually the key unit     | The key unit may be a run, end-to-end trace, or multi-turn thread            |
 
 OpenTelemetry makes the practical case: a slow or incorrect agent response may be caused by a model call, a tool call, a retry loop, or another step in the chain. Without a trace, an operator is guessing. Its GenAI conventions cover model calls, token use, finish reasons, tool calls, and tool results so these operations can be correlated with the rest of a system. [OpenTelemetry’s GenAI observability guide](https://opentelemetry.io/blog/2026/genai-observability/)
 
@@ -36,12 +36,12 @@ The important correction is that visibility into calls is the floor, not the des
 
 An agent system needs more than one level of explanation.
 
-| Unit | What it contains | What it is useful for |
-| --- | --- | --- |
-| **Run** | One model call, retrieval, tool invocation, policy check, evaluation, or approval | Debugging a local decision or dependency |
-| **Trace** | The related runs for one attempt to complete a task | Explaining an end-to-end trajectory and side effects |
-| **Thread** | A longer-lived user or workflow context containing multiple traces | Detecting lost context, stale memory, and repeated failures |
-| **Outcome** | The accepted terminal state, evidence, verifier, and authority | Deciding whether work was actually complete |
+| Unit        | What it contains                                                                  | What it is useful for                                       |
+| ----------- | --------------------------------------------------------------------------------- | ----------------------------------------------------------- |
+| **Run**     | One model call, retrieval, tool invocation, policy check, evaluation, or approval | Debugging a local decision or dependency                    |
+| **Trace**   | The related runs for one attempt to complete a task                               | Explaining an end-to-end trajectory and side effects        |
+| **Thread**  | A longer-lived user or workflow context containing multiple traces                | Detecting lost context, stale memory, and repeated failures |
+| **Outcome** | The accepted terminal state, evidence, verifier, and authority                    | Deciding whether work was actually complete                 |
 
 A slow model response is a run-level issue. A coding agent that makes a valid sequence of calls but changes the wrong files is a trace-level issue. A support agent that gradually loses customer context across several interactions is a thread-level issue. A deployment that looks complete but lacks an approval record is an outcome-level issue.
 
@@ -55,15 +55,15 @@ The most useful trace is not the longest trace. It is the smallest durable recor
 
 Each trace should preserve the following kinds of evidence.
 
-| Layer | Record | Why it matters |
-| --- | --- | --- |
-| **Identity** | trace, thread, task, agent, model, tool, and policy versions | Makes behavior comparable and regressions attributable |
-| **Intent** | normalized task contract, acceptance criteria, risk tier | Shows what the agent was actually meant to do |
-| **Context** | source IDs, retrieval results, memory reads and writes | Explains the information that shaped the decision |
-| **Control** | route, budget, retry reason, permission decision, escalation | Shows why the next transition was allowed |
-| **Action** | validated tool arguments, scope, idempotency key, start/end time, result | Connects proposed activity to real side effects |
-| **Proof** | tests, API responses, citations, evaluator output, reviewer decision | Separates an agent’s claim from evidence |
-| **Outcome** | completed, blocked, needs review, rejected, or timed out | Ensures work has an explicit terminal state |
+| Layer        | Record                                                                   | Why it matters                                         |
+| ------------ | ------------------------------------------------------------------------ | ------------------------------------------------------ |
+| **Identity** | trace, thread, task, agent, model, tool, and policy versions             | Makes behavior comparable and regressions attributable |
+| **Intent**   | normalized task contract, acceptance criteria, risk tier                 | Shows what the agent was actually meant to do          |
+| **Context**  | source IDs, retrieval results, memory reads and writes                   | Explains the information that shaped the decision      |
+| **Control**  | route, budget, retry reason, permission decision, escalation             | Shows why the next transition was allowed              |
+| **Action**   | validated tool arguments, scope, idempotency key, start/end time, result | Connects proposed activity to real side effects        |
+| **Proof**    | tests, API responses, citations, evaluator output, reviewer decision     | Separates an agent’s claim from evidence               |
+| **Outcome**  | completed, blocked, needs review, rejected, or timed out                 | Ensures work has an explicit terminal state            |
 
 This produces a better record than a free-form narrative. Consider the difference:
 
@@ -103,15 +103,15 @@ For many systems, structured metadata plus access-controlled evidence references
 
 Token counts and latency matter. They do not reveal whether the system is useful. The metric set should match the property being operated.
 
-| Property | Measures worth tracking |
-| --- | --- |
-| **Outcome quality** | verified-task success, human acceptance, policy-violation rate, unsupported-claim rate |
-| **Path efficiency** | tool calls per verified task, retry rate, repeated-observation rate, dead-end rate |
-| **Reliability** | terminal-state coverage, timeouts, tool-failure rate, recovery success, escalation rate |
-| **Evidence quality** | consequential actions independently verified, citation validity, stale-context incidence |
-| **Control** | approval-gate coverage, denied-action rate, permission-boundary violations, audit completeness |
-| **Economics** | cost per verified outcome, tokens per completed task, human-review minutes per accepted result |
-| **Drift** | change in outcomes or trajectories by model, prompt, tool, policy, or agent version |
+| Property             | Measures worth tracking                                                                        |
+| -------------------- | ---------------------------------------------------------------------------------------------- |
+| **Outcome quality**  | verified-task success, human acceptance, policy-violation rate, unsupported-claim rate         |
+| **Path efficiency**  | tool calls per verified task, retry rate, repeated-observation rate, dead-end rate             |
+| **Reliability**      | terminal-state coverage, timeouts, tool-failure rate, recovery success, escalation rate        |
+| **Evidence quality** | consequential actions independently verified, citation validity, stale-context incidence       |
+| **Control**          | approval-gate coverage, denied-action rate, permission-boundary violations, audit completeness |
+| **Economics**        | cost per verified outcome, tokens per completed task, human-review minutes per accepted result |
+| **Drift**            | change in outcomes or trajectories by model, prompt, tool, policy, or agent version            |
 
 **Cost per verified outcome** is especially important. A workflow is not efficient merely because one model call is cheap. If it takes four retries, two evaluator calls, and thirty minutes of human repair to create an accepted result, that full cost belongs to the outcome.
 

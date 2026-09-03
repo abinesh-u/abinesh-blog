@@ -12,7 +12,7 @@ import {
   FeaturedSystems,
   LatestArticles,
   CurrentFocus,
-  ClosingCTA
+  ClosingCTA,
 } from "@/features/home";
 
 import { siteMetadata } from "@/lib/metadata";
@@ -35,7 +35,10 @@ export const Route = createFileRoute("/")({
       { property: "og:image", content: siteMetadata.imageUrl },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Abinesh U — Designing Intelligent Systems" },
-      { name: "twitter:description", content: "Agentic AI · Multi-Agent Architectures · Production AI Infrastructure" },
+      {
+        name: "twitter:description",
+        content: "Agentic AI · Multi-Agent Architectures · Production AI Infrastructure",
+      },
       { name: "twitter:image", content: siteMetadata.imageUrl },
     ],
     links: [{ rel: "canonical", href: `${siteMetadata.url}/` }],
@@ -58,17 +61,4 @@ function Home() {
   );
 }
 
-
-
-
 // ArchitectureFlow replaced by inline flowchart nodes styled to match the ChatGPT reference design
-
-
-
-
-
-
-
-
-
-

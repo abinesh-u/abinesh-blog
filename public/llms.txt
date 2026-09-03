@@ -9,7 +9,7 @@ This website serves as the primary portfolio and technical publication platform 
 - [Home](https://abinesh.blog/): Core overview of systems, projects, and latest publications.
 - [About](https://abinesh.blog/about): Detailed professional background, target AI engineering skill stack, and entities.
 - [Systems](https://abinesh.blog/systems): Deep-dives into AI systems architecture, agent runtimes, and memory schemas.
-- [Projects](https://abinesh.blog/projects): Engineering case studies and production code repositories for Hermes, Athena, and Aegis.
+- [Projects](https://abinesh.blog/projects): Engineering case studies and production code repositories for Hermes, Athena, Aegis, and Sollu.
 - [Blog](https://abinesh.blog/blog): Long-form documentation-style technical notes on agent execution patterns and tradeoffs.
 - [Contact](https://abinesh.blog/contact): Workstation links, communication protocols, and collaboration channels.
 
@@ -18,6 +18,7 @@ This website serves as the primary portfolio and technical publication platform 
 - [Hermes](https://abinesh.blog/projects#hermes): Research & multi-agent orchestrator utilizing LangGraph, FastAPI, Redis, and Qdrant.
 - [Athena](https://abinesh.blog/projects#athena): Knowledge intelligence platform with FastAPI, Qdrant, PostgreSQL, and OpenAI.
 - [Aegis](https://abinesh.blog/projects#aegis): Evaluation & security framework for testing LLM behavior in production environments.
+- [Sollu](https://abinesh.blog/projects#sollu): Voice-note errand agent built with Google ADK, Gemini, Cloud Run, and an MCP execution sandbox.
 
 ## Core Systems & Frameworks
 

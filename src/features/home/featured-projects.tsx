@@ -22,10 +22,14 @@ export function FeaturedProjects() {
             <h3 className="mt-6 text-xl font-semibold tracking-tight group-hover:underline underline-offset-4">
               {p.title}
             </h3>
-            <p className="mt-3 text-sm text-muted-foreground leading-relaxed flex-1">{p.abstract}</p>
+            <p className="mt-3 text-sm text-muted-foreground leading-relaxed flex-1">
+              {p.abstract}
+            </p>
             <div className="mt-6 mono-caps flex items-center gap-1">
               <span>Case study</span>
-              <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1">→</span>
+              <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1">
+                →
+              </span>
             </div>
           </Link>
         ))}

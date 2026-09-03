@@ -75,8 +75,8 @@ describe("Contact Page Redesign - Static AST & Configuration Verification", () =
     // Verifies route head meta contains the exact page properties
     expect(content).toContain("title: `Contact — ${siteMetadata.name}`");
     expect(content).toContain('name: "description"');
-    expect(content).toContain("property: \"og:url\", content: `${siteMetadata.url}/contact`");
-    expect(content).toContain("links: [{ rel: \"canonical\", href: `${siteMetadata.url}/contact` }]");
+    expect(content).toContain('property: "og:url", content: `${siteMetadata.url}/contact`');
+    expect(content).toContain('links: [{ rel: "canonical", href: `${siteMetadata.url}/contact` }]');
   });
 
   // ==========================================
@@ -230,7 +230,7 @@ describe("Contact Page Redesign - Static AST & Configuration Verification", () =
   });
 
   test("TC-4.2.3: Accessibility screen reader availability", () => {
-    // Verify that the element's content is visually hidden with class styles (max-h-0, opacity-0) 
+    // Verify that the element's content is visually hidden with class styles (max-h-0, opacity-0)
     // rather than using display:none or hidden attributes, which preserves accessibility.
     expect(content).not.toContain('style={{ display: "none" }}');
     expect(content).not.toContain('className="hidden"');

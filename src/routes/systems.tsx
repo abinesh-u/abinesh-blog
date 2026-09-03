@@ -19,7 +19,10 @@ export const Route = createFileRoute("/systems")({
       { property: "og:image", content: siteMetadata.imageUrl },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Systems — Architecture Breakdowns by Abinesh U" },
-      { name: "twitter:description", content: "Architecture breakdowns for production AI systems." },
+      {
+        name: "twitter:description",
+        content: "Architecture breakdowns for production AI systems.",
+      },
       { name: "twitter:image", content: siteMetadata.imageUrl },
     ],
     links: [{ rel: "canonical", href: `${siteMetadata.url}/systems` }],
@@ -99,7 +102,9 @@ function Systems() {
                 </div>
               </div>
               <div className="col-span-12 md:col-span-8">
-                <h2 className="text-2xl md:text-3xl font-semibold tracking-tight transition-transform duration-300 group-hover:translate-x-1">{s.title}</h2>
+                <h2 className="text-2xl md:text-3xl font-semibold tracking-tight transition-transform duration-300 group-hover:translate-x-1">
+                  {s.title}
+                </h2>
                 <p className="mt-3 text-sm text-muted-foreground leading-relaxed max-w-2xl">
                   {s.description}
                 </p>
@@ -107,7 +112,9 @@ function Systems() {
               <div className="col-span-12 md:col-span-2 md:text-right self-end">
                 <span className="mono-caps inline-flex items-center gap-1">
                   <span>Open</span>
-                  <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1">→</span>
+                  <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1">
+                    →
+                  </span>
                 </span>
               </div>
             </article>

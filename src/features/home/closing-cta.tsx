@@ -19,7 +19,9 @@ export function ClosingCTA() {
         </div>
       </div>
       <div className="relative mx-auto max-w-7xl px-6 lg:px-10 py-20 md:py-24 text-center">
-        <div className="mono-caps text-muted-foreground reveal-trigger delay-100">06 / Next step</div>
+        <div className="mono-caps text-muted-foreground reveal-trigger delay-100">
+          06 / Next step
+        </div>
         <h2 className="mt-8 display-lg max-w-4xl mx-auto reveal-trigger delay-200">
           Let's build something
           <br />
@@ -35,14 +37,18 @@ export function ClosingCTA() {
             className="group text-xs font-mono uppercase tracking-widest bg-foreground text-background px-6 py-3.5 hover:opacity-90 transition-opacity focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring inline-flex items-center gap-1.5"
           >
             <span>Get in touch</span>
-            <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1">→</span>
+            <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1">
+              →
+            </span>
           </Link>
           <Link
             to="/systems"
             className="group text-xs font-mono uppercase tracking-widest border border-foreground px-6 py-3.5 hover:bg-foreground hover:text-background transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring inline-flex items-center gap-1.5"
           >
             <span>Explore systems</span>
-            <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1">→</span>
+            <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-1">
+              →
+            </span>
           </Link>
         </div>
       </div>

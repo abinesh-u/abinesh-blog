@@ -21,4 +21,3 @@ export function BlueprintFrame({ children }: { children: ReactNode }) {
     </div>
   );
 }
-

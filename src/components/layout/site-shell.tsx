@@ -30,12 +30,12 @@ export function SiteShell({ children }: { children: ReactNode }) {
         root: null,
         rootMargin: "0px 0px -10px 0px",
         threshold: 0.01,
-      }
+      },
     );
 
     const observeElements = () => {
       const elements = document.querySelectorAll(
-        ".reveal-trigger, .reveal-trigger-scale, .reveal-trigger-left, .reveal-trigger-right"
+        ".reveal-trigger, .reveal-trigger-scale, .reveal-trigger-left, .reveal-trigger-right",
       );
       elements.forEach((el) => {
         if (!el.classList.contains("reveal-active")) {
@@ -110,7 +110,9 @@ function Header() {
           className="group hidden md:inline-flex items-center gap-1.5 text-[11px] font-mono uppercase tracking-widest bg-foreground text-background rounded-full px-4 py-1.5 hover:opacity-90 active:scale-[0.98] transition-all duration-300 ease-expo focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring"
         >
           <span>Contact</span>
-          <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-0.5">→</span>
+          <span className="inline-block transition-transform duration-300 ease-expo group-hover:translate-x-0.5">
+            →
+          </span>
         </Link>
       </div>
     </header>
@@ -133,7 +135,10 @@ function Footer() {
         {/* Grid of columns */}
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 lg:gap-12">
           {/* Brand & Status Column */}
-          <div className="col-span-2 md:col-span-3 lg:col-span-1 space-y-6 reveal-trigger" style={{ transitionDelay: "50ms" }}>
+          <div
+            className="col-span-2 md:col-span-3 lg:col-span-1 space-y-6 reveal-trigger"
+            style={{ transitionDelay: "50ms" }}
+          >
             <div className="flex items-center gap-3">
               <img
                 src="/assets/common/logo.svg"
@@ -158,14 +163,18 @@ function Footer() {
                 <span>All systems operational</span>
               </div>
               <p className="font-mono text-[9px] text-muted-foreground leading-relaxed">
-                © {new Date().getFullYear()} Abinesh U.<br />All architectures fully documented.
+                © {new Date().getFullYear()} Abinesh U.
+                <br />
+                All architectures fully documented.
               </p>
             </div>
           </div>
 
           {/* Directory Column */}
           <div className="reveal-trigger" style={{ transitionDelay: "100ms" }}>
-            <div className="text-[11px] font-mono uppercase tracking-widest text-foreground/80 mb-4">Navigation</div>
+            <div className="text-[11px] font-mono uppercase tracking-widest text-foreground/80 mb-4">
+              Navigation
+            </div>
             <ul className="space-y-2">
               {footerNav.map((n) => (
                 <li key={n.to}>
@@ -182,7 +191,9 @@ function Footer() {
 
           {/* Systems Column */}
           <div className="reveal-trigger" style={{ transitionDelay: "150ms" }}>
-            <div className="text-[11px] font-mono uppercase tracking-widest text-foreground/80 mb-4">Systems</div>
+            <div className="text-[11px] font-mono uppercase tracking-widest text-foreground/80 mb-4">
+              Systems
+            </div>
             <ul className="space-y-2">
               {systems.map((s) => (
                 <li key={s.slug}>
@@ -200,7 +211,9 @@ function Footer() {
 
           {/* Case Studies Column */}
           <div className="reveal-trigger" style={{ transitionDelay: "200ms" }}>
-            <div className="text-[11px] font-mono uppercase tracking-widest text-foreground/80 mb-4">Case Studies</div>
+            <div className="text-[11px] font-mono uppercase tracking-widest text-foreground/80 mb-4">
+              Case Studies
+            </div>
             <ul className="space-y-2">
               {projects.map((p) => (
                 <li key={p.slug}>
@@ -218,7 +231,9 @@ function Footer() {
 
           {/* Gateways Column */}
           <div className="reveal-trigger" style={{ transitionDelay: "250ms" }}>
-            <div className="text-[11px] font-mono uppercase tracking-widest text-foreground/80 mb-4">Gateways</div>
+            <div className="text-[11px] font-mono uppercase tracking-widest text-foreground/80 mb-4">
+              Gateways
+            </div>
             <ul className="space-y-2">
               {socialLinksList.map((l) => (
                 <li key={l.href}>
@@ -229,7 +244,9 @@ function Footer() {
                     className="group text-[13px] text-muted-foreground hover:text-foreground transition-colors duration-200 flex items-center gap-1 py-1"
                   >
                     <span>{l.label}</span>
-                    <span className="text-[10px] text-muted-foreground/50 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">↗</span>
+                    <span className="text-[10px] text-muted-foreground/50 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
+                      ↗
+                    </span>
                   </a>
                 </li>
               ))}
@@ -240,4 +257,3 @@ function Footer() {
     </footer>
   );
 }
-

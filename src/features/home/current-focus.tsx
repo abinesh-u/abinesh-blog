@@ -45,7 +45,11 @@ export function Stat({ k, label }: { k: string; label: string }) {
   );
 }
 
-export function CurrentFocus({ onHoverMapping }: { onHoverMapping: (mapping: string | null) => void }) {
+export function CurrentFocus({
+  onHoverMapping,
+}: {
+  onHoverMapping: (mapping: string | null) => void;
+}) {
   const focus = [
     {
       k: "01",

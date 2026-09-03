@@ -48,7 +48,7 @@ function addSecurityHeaders(response: Response): Response {
   if (contentType.includes("text/html")) {
     headers.set(
       "Content-Security-Policy",
-      "default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; connect-src 'self';"
+      "default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; connect-src 'self';",
     );
   }
 
@@ -110,7 +110,7 @@ export default {
         new Response(renderErrorPage(), {
           status: 500,
           headers: { "content-type": "text/html; charset=utf-8" },
-        })
+        }),
       );
     }
   },

@@ -22,7 +22,8 @@ mock.module("@tanstack/react-router", () => {
 // Mock SiteShell to isolate Contact component testing
 mock.module("@/components/site-shell", () => {
   return {
-    SiteShell: ({ children }: any) => React.createElement("div", { className: "site-shell-mock" }, children),
+    SiteShell: ({ children }: any) =>
+      React.createElement("div", { className: "site-shell-mock" }, children),
   };
 });
 
@@ -50,10 +51,12 @@ describe("Contact Redesign - Consolidated Adversarial & Edge Case Verification",
     });
 
     test("All siteMetadata socials keys are represented in socialLinksList and sameAsUrls", () => {
-      const socialKeys = Object.keys(siteMetadata.socials) as Array<keyof typeof siteMetadata.socials>;
-      const socialLinksUrls = socialLinksList.map(item => item.href);
-      
-      socialKeys.forEach(key => {
+      const socialKeys = Object.keys(siteMetadata.socials) as Array<
+        keyof typeof siteMetadata.socials
+      >;
+      const socialLinksUrls = socialLinksList.map((item) => item.href);
+
+      socialKeys.forEach((key) => {
         const url = siteMetadata.socials[key];
         expect(sameAsUrls).toContain(url);
         expect(socialLinksUrls).toContain(url);
@@ -66,7 +69,7 @@ describe("Contact Redesign - Consolidated Adversarial & Edge Case Verification",
         const headData = Route.options.head({} as any);
         const titleMeta = headData.meta.find((m: any) => m.title !== undefined);
         const descMeta = headData.meta.find((m: any) => m.name === "description");
-        
+
         expect(titleMeta?.title).toBe(`Contact — ${siteMetadata.name}`);
         expect(descMeta?.content).toContain(siteMetadata.name);
       }
@@ -121,35 +124,40 @@ describe("Contact Redesign - Consolidated Adversarial & Edge Case Verification",
 
   describe("UX Interactivity & Style Conflicts", () => {
     test("Sticker image: responds to hover and does not have pointer-events-none", () => {
-      const match = html.match(/<img[^>]+src="\/assets\/contact\/sticker\.svg"[^>]*class="([^"]+)"/);
+      const match = html.match(
+        /<img[^>]+src="\/assets\/contact\/sticker\.svg"[^>]*class="([^"]+)"/,
+      );
       expect(match).not.toBeNull();
       if (match) {
         const classes = match[1].split(" ");
         const hasPointerEventsNone = classes.includes("pointer-events-none");
-        const hasHoverScale = classes.some(c => c.startsWith("hover:"));
-        
+        const hasHoverScale = classes.some((c) => c.startsWith("hover:"));
+
         expect(hasPointerEventsNone).toBe(false);
         expect(hasHoverScale).toBe(true);
       }
     });
 
     test("Keyboard Navigation Accessibility - Detail cards support keyboard focus transition styles", () => {
-      const hasGroupFocusWithin = contactSource.includes("group-focus-within:opacity-100") &&
-                                  contactSource.includes("group-focus-within:max-h-40");
+      const hasGroupFocusWithin =
+        contactSource.includes("group-focus-within:opacity-100") &&
+        contactSource.includes("group-focus-within:max-h-40");
       expect(hasGroupFocusWithin).toBe(true);
     });
 
     test("Mobile Touch Accessibility - Communication cards support tap state and touch event toggles", () => {
-      const hasTouchEvents = contactSource.includes("onTouchStart") && contactSource.includes("useState");
+      const hasTouchEvents =
+        contactSource.includes("onTouchStart") && contactSource.includes("useState");
       expect(hasTouchEvents).toBe(true);
     });
 
     test("Ecosystem status indicator color robustness", () => {
       const hasDynamicStatusColors = contactSource.includes("getStatusColorClass");
       expect(hasDynamicStatusColors).toBe(true);
-      
-      const hasHardcodedEcosystemEmerald = contactSource.includes("bg-emerald-500 animate-pulse") && 
-                                           !contactSource.includes("getStatusColorClass");
+
+      const hasHardcodedEcosystemEmerald =
+        contactSource.includes("bg-emerald-500 animate-pulse") &&
+        !contactSource.includes("getStatusColorClass");
       expect(hasHardcodedEcosystemEmerald).toBe(false);
     });
   });
@@ -160,7 +168,7 @@ describe("Contact Redesign - Consolidated Adversarial & Edge Case Verification",
       // and each of the 3 column wrappers uses px-3 to maintain the visual 24px gutter.
       const hasGapX0 = contactSource.includes("gap-x-0");
       const hasPx3 = contactSource.includes("px-3");
-      
+
       expect(hasGapX0).toBe(true);
       expect(hasPx3).toBe(true);
     });

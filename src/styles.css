@@ -382,22 +382,30 @@
 .reveal-trigger {
   opacity: 0;
   transform: translateY(16px);
-  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  transition:
+    opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .reveal-trigger-scale {
   opacity: 0;
   transform: scale(0.96) translateY(8px);
-  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  transition:
+    opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .reveal-trigger-left {
   opacity: 0;
   transform: translateX(-16px);
-  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  transition:
+    opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .reveal-trigger-right {
   opacity: 0;
   transform: translateX(16px);
-  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  transition:
+    opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
 }
 .reveal-active {
   opacity: 1 !important;
@@ -406,8 +414,13 @@
 
 /* Blinking terminal cursor */
 @keyframes blink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0; }
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
 }
 @utility animate-blink {
   animation: blink 1s step-end infinite;
@@ -415,12 +428,24 @@
 
 /* Concentric live status ripple */
 @keyframes ripple-outer {
-  0% { transform: scale(1); opacity: 0.35; }
-  100% { transform: scale(3.5); opacity: 0; }
+  0% {
+    transform: scale(1);
+    opacity: 0.35;
+  }
+  100% {
+    transform: scale(3.5);
+    opacity: 0;
+  }
 }
 @keyframes ripple-inner {
-  0% { transform: scale(1); opacity: 0.5; }
-  100% { transform: scale(2.2); opacity: 0; }
+  0% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
 }
 .status-indicator {
   position: relative;
@@ -449,8 +474,13 @@
 
 /* Coordinate drift ambient grid background */
 @keyframes bg-drift {
-  0%, 100% { background-position: 0px 0px; }
-  50% { background-position: 10px 10px; }
+  0%,
+  100% {
+    background-position: 0px 0px;
+  }
+  50% {
+    background-position: 10px 10px;
+  }
 }
 .ambient-drift {
   animation: bg-drift 30s linear infinite;
@@ -479,4 +509,3 @@
     display: none !important;
   }
 }
-

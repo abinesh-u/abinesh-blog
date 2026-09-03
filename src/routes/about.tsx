@@ -93,16 +93,14 @@ export const Route = createFileRoute("/about")({
 function About() {
   return (
     <SiteShell>
-      <div
-        className="w-full"
-        itemScope
-        itemType="https://schema.org/Person"
-      >
+      <div className="w-full" itemScope itemType="https://schema.org/Person">
         {/* HERO SECTION */}
         <section
-          style={{
-            '--hero-image-height': '51rem',
-          } as React.CSSProperties}
+          style={
+            {
+              "--hero-image-height": "51rem",
+            } as React.CSSProperties
+          }
           className="relative mx-auto max-w-7xl px-6 lg:px-10 pt-16 pb-2 lg:pb-3 grid grid-cols-12 gap-8 lg:gap-16 items-end"
         >
           <style>{`
@@ -172,7 +170,10 @@ function About() {
                   <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-[9px] text-muted-foreground select-none pointer-events-none absolute -top-6 bg-background/90 px-2 py-0.5 rounded border border-hairline/40 whitespace-nowrap z-30">
                     GitHub
                   </span>
-                  <Github className="w-5 h-5 text-foreground group-hover:text-muted-foreground transition-colors" strokeWidth={2} />
+                  <Github
+                    className="w-5 h-5 text-foreground group-hover:text-muted-foreground transition-colors"
+                    strokeWidth={2}
+                  />
                 </a>
 
                 {/* Medium */}
@@ -208,7 +209,10 @@ function About() {
                   <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-[9px] text-muted-foreground select-none pointer-events-none absolute -top-6 bg-background/90 px-2 py-0.5 rounded border border-hairline/40 whitespace-nowrap z-30">
                     YouTube
                   </span>
-                  <Youtube className="w-5 h-5 text-foreground group-hover:text-muted-foreground transition-colors" strokeWidth={2} />
+                  <Youtube
+                    className="w-5 h-5 text-foreground group-hover:text-muted-foreground transition-colors"
+                    strokeWidth={2}
+                  />
                 </a>
               </div>
             </div>
@@ -228,7 +232,10 @@ function About() {
         </section>
 
         {/* DEFINITIVE IDENTITY / SEO SECTION */}
-        <section className="mx-auto max-w-7xl px-6 lg:px-10 pt-4 lg:pt-6 pb-20 border-t hairline reveal-trigger" id="who">
+        <section
+          className="mx-auto max-w-7xl px-6 lg:px-10 pt-4 lg:pt-6 pb-20 border-t hairline reveal-trigger"
+          id="who"
+        >
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-16">
             <div className="lg:col-span-4">
               <div className="flex items-center gap-4 mb-6">
@@ -315,7 +322,9 @@ function About() {
                 className="inline-flex items-center justify-center border border-foreground px-5 py-3 font-mono text-xs uppercase tracking-widest hover:bg-foreground hover:text-background transition-colors group/btn"
               >
                 <span>Explore Projects</span>
-                <span className="inline-block transition-transform duration-300 ease-expo group-hover/btn:translate-x-1.5 ml-2">→</span>
+                <span className="inline-block transition-transform duration-300 ease-expo group-hover/btn:translate-x-1.5 ml-2">
+                  →
+                </span>
               </Link>
             </div>
 
@@ -346,7 +355,9 @@ function About() {
                 className="mono-caps hover:underline underline-offset-4 inline-flex items-center gap-1.5 group/btn"
               >
                 <span>See what I'm working on</span>
-                <span className="inline-block transition-transform duration-300 ease-expo group-hover/btn:translate-x-1">→</span>
+                <span className="inline-block transition-transform duration-300 ease-expo group-hover/btn:translate-x-1">
+                  →
+                </span>
               </Link>
             </div>
           </div>
@@ -400,7 +411,10 @@ function About() {
 
                 <div className="grid grid-cols-1 md:grid-cols-4 gap-8 relative z-10">
                   {/* Step 1 */}
-                  <div className="group flex flex-col items-center md:items-start reveal-trigger" style={{ transitionDelay: "50ms" }}>
+                  <div
+                    className="group flex flex-col items-center md:items-start reveal-trigger"
+                    style={{ transitionDelay: "50ms" }}
+                  >
                     {/* Node circle */}
                     <div className="w-14 h-14 rounded-full border border-hairline bg-background flex items-center justify-center mono-caps text-foreground/80 group-hover:border-foreground group-hover:text-foreground transition-all duration-300 shadow-sm relative mb-6">
                       01
@@ -434,7 +448,10 @@ function About() {
                   </div>
 
                   {/* Step 2 */}
-                  <div className="group flex flex-col items-center md:items-start reveal-trigger" style={{ transitionDelay: "150ms" }}>
+                  <div
+                    className="group flex flex-col items-center md:items-start reveal-trigger"
+                    style={{ transitionDelay: "150ms" }}
+                  >
                     {/* Node circle */}
                     <div className="w-14 h-14 rounded-full border border-hairline bg-background flex items-center justify-center mono-caps text-foreground/80 group-hover:border-foreground group-hover:text-foreground transition-all duration-300 shadow-sm relative mb-6">
                       02
@@ -467,7 +484,10 @@ function About() {
                   </div>
 
                   {/* Step 3 */}
-                  <div className="group flex flex-col items-center md:items-start reveal-trigger" style={{ transitionDelay: "250ms" }}>
+                  <div
+                    className="group flex flex-col items-center md:items-start reveal-trigger"
+                    style={{ transitionDelay: "250ms" }}
+                  >
                     {/* Node circle */}
                     <div className="w-14 h-14 rounded-full border border-hairline bg-background flex items-center justify-center mono-caps text-foreground/80 group-hover:border-foreground group-hover:text-foreground transition-all duration-300 shadow-sm relative mb-6">
                       03
@@ -499,7 +519,10 @@ function About() {
                   </div>
 
                   {/* Step 4 */}
-                  <div className="group flex flex-col items-center md:items-start reveal-trigger" style={{ transitionDelay: "350ms" }}>
+                  <div
+                    className="group flex flex-col items-center md:items-start reveal-trigger"
+                    style={{ transitionDelay: "350ms" }}
+                  >
                     {/* Node circle */}
                     <div className="w-14 h-14 rounded-full border border-hairline bg-background flex items-center justify-center mono-caps text-foreground/80 group-hover:border-foreground group-hover:text-foreground transition-all duration-300 shadow-sm relative mb-6">
                       04
