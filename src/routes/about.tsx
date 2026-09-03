@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
-import { SiteShell } from "../components/site-shell";
+import { SiteShell } from "@/components/layout/site-shell";
 import { Github, Linkedin, Youtube, Target, Box, ArrowRight } from "lucide-react";
 import { siteMetadata, sameAsUrls } from "../lib/metadata";
 import { MediumIcon, XLogo } from "../components/icons";

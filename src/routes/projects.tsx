@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { SiteShell } from "@/components/site-shell";
+import { SiteShell } from "@/components/layout/site-shell";
 import { projects } from "@/lib/content";
 import { siteMetadata } from "@/lib/metadata";
 

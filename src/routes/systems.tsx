@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { SiteShell, PageHeader } from "@/components/site-shell";
+import { SiteShell } from "@/components/layout/site-shell";
+import { PageHeader } from "@/components/typography";
 import { systems } from "@/lib/content";
 import { siteMetadata } from "@/lib/metadata";
 

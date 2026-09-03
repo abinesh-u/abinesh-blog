@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { SiteShell } from "@/components/site-shell";
+import { SiteShell } from "@/components/layout/site-shell";
 import { articles } from "@/lib/content";
 import { siteMetadata } from "@/lib/metadata";
 import ReactMarkdown from "react-markdown";
