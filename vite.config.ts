@@ -6,7 +6,7 @@ import { nitro } from "nitro/vite";
 // SSR entry: src/server.ts (the project's SSR error wrapper).
 const tanstackStartOptions = {
   importProtection: {
-    behavior: "error",
+    behavior: "error" as const,
     client: {
       files: ["**/server/**"],
       specifiers: ["server-only"],

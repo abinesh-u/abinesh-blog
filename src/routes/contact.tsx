@@ -1,19 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteShell } from "@/components/layout/site-shell";
-import {
-  Mail,
-  Linkedin,
-  Github,
-  Youtube,
-  BookOpen,
-  Code2,
-  Instagram,
-  Terminal,
-  CornerDownLeft,
-} from "lucide-react";
+import { Mail, Linkedin, Github, Youtube, BookOpen, Code2, Instagram } from "lucide-react";
 import { MediumIcon, XLogo } from "@/components/icons";
 import { siteMetadata } from "../lib/metadata";
-import { useState, useEffect, useRef } from "react";
+import { useState } from "react";
 import { TerminalConsoleWidget } from "@/components/widgets/terminal";
 
 const stickerUrl = "/assets/contact/sticker.svg";
@@ -428,18 +418,6 @@ function Contact() {
                         rel="noreferrer"
                         className={`relative border border-foreground/10 ${node.brandBorder} bg-background/50 hover:bg-secondary/40 hover:-translate-y-1 hover:shadow-[0_8px_20px_rgba(0,0,0,0.02)] p-5 rounded transition-all duration-300 ease-expo group cursor-pointer`}
                         onClick={(e) => {
-                          if (node.port === "01") {
-                            e.preventDefault();
-                            window.location.href =
-                              "mailto:" + atob("YWJpbmVzaC5haS5tbEBnbWFpbC5jb20=");
-                          } else if (typeof window !== "undefined" && window.innerWidth < 768) {
-                            if (activeCard !== node.port) {
-                              e.preventDefault();
-                              setActiveCard(node.port);
-                            }
-                          }
-                        }}
-                        onTouchStart={(e) => {
                           if (node.port === "01") {
                             e.preventDefault();
                             window.location.href =

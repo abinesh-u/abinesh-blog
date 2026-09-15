@@ -1,33 +1,8 @@
 import { useState, useEffect, useRef } from "react";
 import { siteMetadata } from "@/lib/metadata";
+import { Terminal, CornerDownLeft } from "lucide-react";
 
-interface TerminalLine {
-  type: "input" | "output" | "system";
-  text: string;
-}
-
-const commands = [
-  "help",
-  "about",
-  "status",
-  "stack",
-  "projects",
-  "systems",
-  "architecture",
-  "blog",
-  "contact",
-  "availability",
-  "location",
-  "resume",
-  "github",
-  "linkedin",
-  "vision",
-  "clear",
-  "whoami",
-  "fortune",
-  "coffee",
-  "sudo hire",
-];
+import { TerminalLine, resolveCommand, availableCommands } from "@/lib/terminal-registry";
 
 export function TerminalConsoleWidget() {
   const [history, setHistory] = useState<TerminalLine[]>(() => [
@@ -141,220 +116,32 @@ export function TerminalConsoleWidget() {
     const baseCmd = args[0];
 
     setTimeout(() => {
-      let outputLines: TerminalLine[] = [];
-      switch (baseCmd) {
-        case "help":
-          outputLines = [
-            { type: "system", text: "--------------------------------" },
-            { type: "output", text: "AVAILABLE COMMANDS" },
-            { type: "output", text: "" },
-            { type: "output", text: "about        - Profile summary" },
-            { type: "output", text: "status       - Availability details" },
-            { type: "output", text: "stack        - Tech stack breakdown" },
-            { type: "output", text: "projects     - Active project repositories" },
-            { type: "output", text: "systems      - Architecture tracks" },
-            { type: "output", text: "architecture - Specializations" },
-            { type: "output", text: "blog         - Published articles" },
-            { type: "output", text: "resume       - Career summary" },
-            { type: "output", text: "availability - Advisory slots" },
-            { type: "output", text: "contact      - Gateways" },
-            { type: "output", text: "github       - Git node link" },
-            { type: "output", text: "linkedin     - Professional graph node" },
-            { type: "output", text: "vision       - Engineering mission" },
-            { type: "output", text: "clear        - Clear buffer" },
-            { type: "system", text: "--------------------------------" },
-          ];
-          break;
-        case "status":
-          outputLines = [
-            { type: "system", text: "--------------------------------" },
-            { type: "output", text: "SYSTEM STATUS" },
-            { type: "output", text: "● AVAILABLE FOR SELECT ADVISORY" },
-            { type: "output", text: "" },
-            { type: "output", text: "Current Focus" },
-            { type: "output", text: "• Multi-Agent Systems" },
-            { type: "output", text: "• Production AI" },
-            { type: "output", text: "• AI Infrastructure" },
-            { type: "output", text: "" },
-            { type: "output", text: "Average Response" },
-            { type: "output", text: "<24 Hours" },
-            { type: "system", text: "--------------------------------" },
-          ];
-          break;
-        case "stack":
-          outputLines = [
-            { type: "output", text: "LANGUAGES" },
-            { type: "output", text: "Python" },
-            { type: "output", text: "TypeScript" },
-            { type: "output", text: "" },
-            { type: "output", text: "FRAMEWORKS" },
-            { type: "output", text: "LangGraph" },
-            { type: "output", text: "FastAPI" },
-            { type: "output", text: "PydanticAI" },
-            { type: "output", text: "OpenAI SDK" },
-            { type: "output", text: "" },
-            { type: "output", text: "VECTOR DATABASES" },
-            { type: "output", text: "Qdrant" },
-            { type: "output", text: "" },
-            { type: "output", text: "DATABASES" },
-            { type: "output", text: "PostgreSQL" },
-            { type: "output", text: "Redis" },
-            { type: "output", text: "" },
-            { type: "output", text: "INFRASTRUCTURE" },
-            { type: "output", text: "Docker" },
-            { type: "output", text: "Vercel" },
-            { type: "output", text: "GPU Runtime" },
-          ];
-          break;
-        case "architecture":
-          outputLines = [
-            { type: "output", text: "SPECIALIZATIONS" },
-            { type: "output", text: "✓ Agent Orchestration" },
-            { type: "output", text: "✓ Memory Systems" },
-            { type: "output", text: "✓ RAG Pipelines" },
-            { type: "output", text: "✓ MCP Integrations" },
-            { type: "output", text: "✓ Evaluation Frameworks" },
-            { type: "output", text: "✓ Production Deployment" },
-          ];
-          break;
-        case "whoami":
-          outputLines = [
-            { type: "output", text: "Abinesh U" },
-            { type: "output", text: "AI Engineer" },
-            { type: "output", text: "Designing intelligent systems that think before they act." },
-          ];
-          break;
-        case "coffee":
-          outputLines = [
-            { type: "output", text: "ERROR" },
-            { type: "output", text: "Coffee module unavailable." },
-            { type: "output", text: "Engineer recharge required." },
-          ];
-          break;
-        case "sudo hire":
-          outputLines = [
-            { type: "output", text: "Permission Granted." },
-            { type: "output", text: "Opening communication channel..." },
-          ];
-          setTimeout(() => {
-            document.getElementById("channels")?.scrollIntoView({ behavior: "smooth" });
-          }, 500);
-          break;
-        case "clear":
-          setHistory([]);
-          setLoading(false);
-          return;
-        case "about":
-          outputLines = [
-            { type: "output", text: "Abinesh U is an AI Engineer and Systems Architect." },
-            {
-              type: "output",
-              text: "Focused on agentic loops, custom context routing, and MLOps.",
-            },
-          ];
-          break;
-        case "projects":
-          outputLines = [
-            { type: "output", text: "PRJ-01 : Hermes - Voice Intelligence" },
-            { type: "output", text: "PRJ-02 : Athena - Enterprise Retrieval" },
-            { type: "output", text: "PRJ-03 : Aegis  - Decision Governance" },
-          ];
-          break;
-        case "systems":
-          outputLines = [
-            { type: "output", text: "Detected Runtime Modules" },
-            { type: "output", text: "" },
-            { type: "output", text: "✓ Hermes" },
-            { type: "output", text: "Research & Multi-Agent Orchestration" },
-            { type: "output", text: "" },
-            { type: "output", text: "✓ Athena" },
-            { type: "output", text: "Knowledge Intelligence Platform" },
-            { type: "output", text: "" },
-            { type: "output", text: "✓ Aegis" },
-            { type: "output", text: "Evaluation & Security Framework" },
-            { type: "output", text: "" },
-            { type: "system", text: 'Type "open <name>" (e.g. open hermes) to inspect.' },
-          ];
-          break;
-        case "open":
-          const target = args[1];
-          if (!target) {
-            outputLines = [
-              { type: "output", text: "Usage: open <module>" },
-              { type: "output", text: "Available modules: hermes, athena, aegis" },
-            ];
-          } else if (target === "hermes" || target === "athena" || target === "aegis") {
-            const capitalize = target.charAt(0).toUpperCase() + target.slice(1);
-            outputLines = [
-              { type: "output", text: `Opening ${capitalize}...` },
-              { type: "output", text: "Redirecting..." },
-            ];
+      const result = resolveCommand(trimmed);
+
+      // Handle generic side effects dictated by the registry
+      const effect = result.effect;
+      if (effect) {
+        switch (effect.type) {
+          case "clear":
+            setHistory([]);
+            setLoading(false);
+            return;
+          case "scroll_channels":
+            setTimeout(() => {
+              document.getElementById("channels")?.scrollIntoView({ behavior: "smooth" });
+            }, 500);
+            break;
+          case "redirect":
             setTimeout(() => {
               if (typeof window !== "undefined") {
-                window.location.href = `/projects#${target}`;
+                window.location.href = effect.url;
               }
             }, 800);
-          } else {
-            outputLines = [
-              { type: "output", text: `Module not detected: ${target}` },
-              { type: "output", text: "Available modules: hermes, athena, aegis" },
-            ];
-          }
-          break;
-        case "blog":
-          outputLines = [
-            { type: "output", text: "ART-08 : The Shape of Agentic Systems" },
-            { type: "output", text: "ART-07 : Memory Is the System" },
-            { type: "output", text: "ART-06 : RAG Is a Retrieval Problem" },
-            { type: "output", text: "ART-05 : Evals as Product Engineering" },
-          ];
-          break;
-        case "contact":
-          outputLines = [
-            { type: "output", text: "EMAIL    : abinesh.ai.ml@gmail.com" },
-            { type: "output", text: "LINKEDIN : /in/abineshu" },
-            { type: "output", text: "GITHUB   : @abinesh-u" },
-          ];
-          break;
-        case "availability":
-          outputLines = [{ type: "output", text: "AVAILABILITY : ACCEPTING SELECT ADVISORY" }];
-          break;
-        case "location":
-          outputLines = [{ type: "output", text: "BENGALURU, IN" }];
-          break;
-        case "resume":
-          outputLines = [
-            { type: "output", text: "RESUME LINK" },
-            { type: "output", text: "Request resume via email: abinesh.ai.ml@gmail.com" },
-          ];
-          break;
-        case "github":
-          outputLines = [{ type: "output", text: "https://github.com/abinesh-u" }];
-          break;
-        case "linkedin":
-          outputLines = [{ type: "output", text: "https://linkedin.com/in/abineshu" }];
-          break;
-        case "vision":
-          outputLines = [
-            { type: "output", text: "Designing intelligent systems that think before they act." },
-          ];
-          break;
-        case "fortune":
-          const quotes = [
-            "Simple systems scale farther.",
-            "Every agent deserves good memory.",
-            "Architecture is communication.",
-            "Design for orchestration, not automation.",
-          ];
-          const randomQuote = quotes[Math.floor(Math.random() * quotes.length)];
-          outputLines = [{ type: "output", text: `"${randomQuote}"` }];
-          break;
-        default:
-          outputLines = [
-            { type: "output", text: "Command not found." },
-            { type: "output", text: 'Type "help" for available commands.' },
-          ];
+            break;
+        }
       }
+
+      const outputLines = result.lines;
 
       // Write lines staggered with a 50ms interval to feel premium & dynamic
       outputLines.forEach((line, index) => {
@@ -379,7 +166,7 @@ export function TerminalConsoleWidget() {
       e.preventDefault();
       const val = inputVal.trim().toLowerCase();
       if (!val) return;
-      const matches = commands.filter((c) => c.startsWith(val));
+      const matches = availableCommands.filter((c) => c.startsWith(val));
       if (matches.length === 1) {
         setInputVal(matches[0]);
       } else if (matches.length > 1) {

@@ -18,7 +18,7 @@ export const Route = createFileRoute("/blog_/$slug")({
     return { slug: params.slug };
   },
   head: ({ loaderData }) => {
-    const article = articles.find((a) => a.slug === loaderData.slug);
+    const article = articles.find((a) => a.slug === loaderData?.slug);
     if (!article) return {};
     const socialImage = article.socialImage
       ? `${siteMetadata.url}${article.socialImage}`
