@@ -70,7 +70,7 @@ export default {
       host.includes("::");
 
     if (!isLocalhost) {
-      const canonicalHost = "abinesh.blog";
+      const canonicalHost = "abineshu.dev";
       const hasWww = host.startsWith("www.");
       const isHttp = url.protocol === "http:";
       const isWrongHost = host !== canonicalHost;

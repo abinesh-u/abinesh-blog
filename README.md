@@ -1,8 +1,8 @@
-# abinesh.blog
+# abineshu.dev
 
 Personal site and technical writing platform for Abinesh U — AI systems engineering, agentic infrastructure, and architecture notes. Built with React 19, TanStack Start (SSR), TypeScript, and Tailwind v4.
 
-Live at [abinesh.blog](https://abinesh.blog).
+Live at [abineshu.dev](https://abineshu.dev).
 
 ## Quick start
 
@@ -35,7 +35,7 @@ The dev server starts at `http://localhost:3000`.
 - **Content**: Blog posts authored as Markdown (`src/content/blog/`), rendered via `react-markdown` + `remark-gfm`
 - **Forms/validation**: `react-hook-form` + `zod`
 - **Runtime & tooling**: Bun (package manager, script runner, test runner), Vite 8
-- **Deployment**: Vercel, canonical host `abinesh.blog` (redirects from `www.` and the `.vercel.app` domain)
+- **Deployment**: Vercel, canonical host `abineshu.dev` (redirects from `www.` and the `.vercel.app` domain)
 
 ## Repository structure
 

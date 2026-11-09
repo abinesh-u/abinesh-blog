@@ -1,8 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 import { articles } from "../lib/content";
+import { siteMetadata } from "../lib/metadata";
 
-const BASE_URL = "https://abinesh.blog";
+const BASE_URL = siteMetadata.url;
 
 interface SitemapEntry {
   path: string;

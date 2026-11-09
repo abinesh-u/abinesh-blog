@@ -130,7 +130,7 @@ describe("Contact Component - Dynamic DOM & Integration Validation", () => {
   // ==========================================
   test("TC-6.1: Terminal console widget presence", () => {
     expect(html).toContain("Terminal Console");
-    expect(html).toContain("agent@abinesh.blog:~");
+    expect(html).toContain("agent@abineshu.dev:~");
   });
 
   test("TC-6.2: Terminal metadata and version details", () => {
@@ -280,7 +280,7 @@ describe("Contact Component - Dynamic DOM & Integration Validation", () => {
 
     expect(titleMeta?.title).toBe("Contact — Abinesh U");
     expect(descMeta?.content).toContain("Get in touch with Abinesh U");
-    expect(canonicalLink?.href).toBe("https://abinesh.blog/contact");
+    expect(canonicalLink?.href).toBe("https://abineshu.dev/contact");
   });
 
   test("TC-4.4: Layout shifting prevention during dynamic hover transitions", () => {

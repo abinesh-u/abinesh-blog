@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://abinesh.blog/sitemap.xml
+Sitemap: https://abineshu.dev/sitemap.xml

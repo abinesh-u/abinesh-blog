@@ -108,7 +108,7 @@ export function TerminalConsoleWidget() {
     setCmdHistory(updatedHistory);
     setHistoryPointer(updatedHistory.length);
 
-    setHistory((prev) => [...prev, { type: "input", text: `agent@abinesh.blog:~$ ${trimmed}` }]);
+    setHistory((prev) => [...prev, { type: "input", text: `agent@abineshu.dev:~$ ${trimmed}` }]);
     setLoading(true);
 
     const cmdLower = trimmed.toLowerCase();
@@ -172,7 +172,7 @@ export function TerminalConsoleWidget() {
       } else if (matches.length > 1) {
         setHistory((prev) => [
           ...prev,
-          { type: "input", text: `agent@abinesh.blog:~$ ${inputVal}` },
+          { type: "input", text: `agent@abineshu.dev:~$ ${inputVal}` },
           { type: "output", text: matches.join("    ") },
         ]);
       }
@@ -217,7 +217,7 @@ export function TerminalConsoleWidget() {
           <div className="w-1.5 h-1.5 rounded-full bg-foreground/15" />
           <div className="w-1.5 h-1.5 rounded-full bg-foreground/15" />
         </div>
-        <span className="text-[9px] text-foreground/45 tracking-wider">agent@abinesh.blog:~</span>
+        <span className="text-[9px] text-foreground/45 tracking-wider">agent@abineshu.dev:~</span>
         <Terminal className="w-3 h-3 text-foreground/40" />
       </div>
 
@@ -263,7 +263,7 @@ export function TerminalConsoleWidget() {
         {/* Input area */}
         <div className="flex items-center gap-2 pt-1">
           {bootComplete ? (
-            <span className="text-foreground/50 font-semibold">agent@abinesh.blog:~$</span>
+            <span className="text-foreground/50 font-semibold">agent@abineshu.dev:~$</span>
           ) : (
             <span className="text-foreground/30 font-semibold">$</span>
           )}

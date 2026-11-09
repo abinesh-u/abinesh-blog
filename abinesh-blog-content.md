@@ -9,8 +9,8 @@ Compiled from the repository. Scope: real content only — page copy, blog posts
 - **Name:** Abinesh U
 - **Title:** About Abinesh U | AI Engineer
 - **Description:** Abinesh U is an AI Engineer specializing in Agentic AI, Multi-Agent Systems, AI Architecture, AI Infrastructure, and Production AI systems.
-- **URL:** https://abinesh.blog
-- **Image:** https://abinesh.blog/assets/about/abinesh-public-profile.png
+- **URL:** https://abineshu.dev
+- **Image:** https://abineshu.dev/assets/about/abinesh-public-profile.png
 - **Knows about:** AI Engineering, Agentic AI, Multi-Agent Systems, AI Architecture, AI Infrastructure, Production AI, Context Engineering
 
 **Socials:**
@@ -166,7 +166,7 @@ Header: "Architecture case studies." — "Production-grade AI systems documented
 - Response latency: 98% / < 24 hours
 - Primary gateway: LinkedIn / Email
 
-**Terminal easter egg:** an interactive fake terminal (`agent@abinesh.blog:~$`) supporting commands like `help`, `about`, `status`, `stack`, `projects`, `systems`, `architecture`, `blog`, `contact`, `availability`, `location`, `resume`, `github`, `linkedin`, `vision`, `whoami`, `fortune`, `sudo hire`. Sample outputs:
+**Terminal easter egg:** an interactive fake terminal (`agent@abineshu.dev:~$`) supporting commands like `help`, `about`, `status`, `stack`, `projects`, `systems`, `architecture`, `blog`, `contact`, `availability`, `location`, `resume`, `github`, `linkedin`, `vision`, `whoami`, `fortune`, `sudo hire`. Sample outputs:
 
 - `whoami` → "Abinesh U / AI Engineer / Designing intelligent systems that think before they act."
 - `stack` → Languages: Python, TypeScript. Frameworks: LangGraph, FastAPI, PydanticAI, OpenAI SDK. Vector DB: Qdrant. Databases: PostgreSQL, Redis. Infra: Docker, Vercel, GPU Runtime.
