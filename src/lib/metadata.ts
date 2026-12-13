@@ -3,8 +3,8 @@ export const siteMetadata = {
   title: "About Abinesh U | AI Engineer",
   description:
     "Abinesh U is an AI Engineer specializing in Agentic AI, Multi-Agent Systems, AI Architecture, AI Infrastructure, and Production AI systems.",
-  url: "https://www.abineshu.dev",
-  imageUrl: "https://www.abineshu.dev/assets/about/abinesh-public-profile.png",
+  url: "https://abineshu.dev",
+  imageUrl: "https://abineshu.dev/assets/about/abinesh-public-profile.png",
   socials: {
     linkedin: "https://www.linkedin.com/in/abineshu/",
     github: "https://github.com/abinesh-u",

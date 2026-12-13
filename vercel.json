@@ -8,7 +8,7 @@
           "value": "abinesh.blog"
         }
       ],
-      "destination": "https://www.abineshu.dev/:path*",
+      "destination": "https://abineshu.dev/:path*",
       "statusCode": 308
     },
     {
@@ -19,7 +19,7 @@
           "value": "www.abinesh.blog"
         }
       ],
-      "destination": "https://www.abineshu.dev/:path*",
+      "destination": "https://abineshu.dev/:path*",
       "statusCode": 308
     },
     {
@@ -30,7 +30,7 @@
           "value": "abinesh-blog.vercel.app"
         }
       ],
-      "destination": "https://www.abineshu.dev/:path*",
+      "destination": "https://abineshu.dev/:path*",
       "statusCode": 308
     }
   ]

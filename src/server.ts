@@ -70,11 +70,12 @@ export default {
       host.includes("::");
 
     if (!isLocalhost) {
-      const canonicalHost = "www.abineshu.dev";
+      const canonicalHost = "abineshu.dev";
+      const hasWww = host.startsWith("www.");
       const isHttp = url.protocol === "http:";
       const isWrongHost = host !== canonicalHost;
 
-      if (isHttp || isWrongHost) {
+      if (hasWww || isHttp || isWrongHost) {
         url.protocol = "https:";
         url.hostname = canonicalHost;
         url.port = "";

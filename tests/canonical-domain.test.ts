@@ -31,32 +31,32 @@ type HeadResult = {
 
 type HeadFn = () => HeadResult;
 
-describe("Canonical domain configuration (www.abineshu.dev)", () => {
-  test("server.ts serves https://www.abineshu.dev without redirecting", async () => {
-    const req = new Request("https://www.abineshu.dev/about", {
-      headers: { host: "www.abineshu.dev" },
+describe("Canonical domain configuration (abineshu.dev)", () => {
+  test("server.ts serves https://abineshu.dev without redirecting", async () => {
+    const req = new Request("https://abineshu.dev/about", {
+      headers: { host: "abineshu.dev" },
     });
     const res = await server.fetch(req, {}, {});
     expect(res.status).toBe(200);
     expect(res.headers.get("location")).toBeNull();
   });
 
-  test("server.ts redirects apex, http, and vercel.app hosts to https://www.abineshu.dev", async () => {
+  test("server.ts redirects www, http, and legacy hosts to https://abineshu.dev", async () => {
     const cases = [
       {
-        url: "https://abineshu.dev/blog/loop-engineering",
-        host: "abineshu.dev",
-        expected: "https://www.abineshu.dev/blog/loop-engineering",
+        url: "https://www.abineshu.dev/blog/loop-engineering",
+        host: "www.abineshu.dev",
+        expected: "https://abineshu.dev/blog/loop-engineering",
       },
       {
-        url: "http://www.abineshu.dev/contact?ref=test",
-        host: "www.abineshu.dev",
-        expected: "https://www.abineshu.dev/contact?ref=test",
+        url: "http://abineshu.dev/contact?ref=test",
+        host: "abineshu.dev",
+        expected: "https://abineshu.dev/contact?ref=test",
       },
       {
         url: "https://abinesh-blog.vercel.app/systems",
         host: "abinesh-blog.vercel.app",
-        expected: "https://www.abineshu.dev/systems",
+        expected: "https://abineshu.dev/systems",
       },
     ];
 
@@ -76,14 +76,14 @@ describe("Canonical domain configuration (www.abineshu.dev)", () => {
     expect(res.status).toBe(200);
   });
 
-  test("siteMetadata uses https://www.abineshu.dev", () => {
-    expect(siteMetadata.url).toBe("https://www.abineshu.dev");
+  test("siteMetadata uses https://abineshu.dev", () => {
+    expect(siteMetadata.url).toBe("https://abineshu.dev");
     expect(siteMetadata.imageUrl).toBe(
-      "https://www.abineshu.dev/assets/about/abinesh-public-profile.png",
+      "https://abineshu.dev/assets/about/abinesh-public-profile.png",
     );
   });
 
-  test("route head canonical and og:url tags match https://www.abineshu.dev", () => {
+  test("route head canonical and og:url tags match https://abineshu.dev", () => {
     const routes: Array<{ route: { options: { head?: HeadFn } }; path: string }> = [
       { route: HomeRoute as unknown as { options: { head?: HeadFn } }, path: "/" },
       { route: AboutRoute as unknown as { options: { head?: HeadFn } }, path: "/about" },
@@ -96,7 +96,7 @@ describe("Canonical domain configuration (www.abineshu.dev)", () => {
     for (const { route, path } of routes) {
       const head = route.options.head?.();
       expect(head).toBeDefined();
-      const expectedUrl = `https://www.abineshu.dev${path}`;
+      const expectedUrl = `https://abineshu.dev${path}`;
       const canonical = head?.links?.find((l) => l.rel === "canonical");
       const ogUrl = head?.meta?.find((m) => m.property === "og:url");
       expect(canonical?.href).toBe(expectedUrl);
@@ -104,7 +104,7 @@ describe("Canonical domain configuration (www.abineshu.dev)", () => {
     }
   });
 
-  test("sitemap.xml and rss.xml use https://www.abineshu.dev", async () => {
+  test("sitemap.xml and rss.xml use https://abineshu.dev", async () => {
     const sitemapHandler = (
       SitemapRoute as unknown as {
         options: { server: { handlers: { GET: () => Promise<Response> } } };
@@ -112,9 +112,9 @@ describe("Canonical domain configuration (www.abineshu.dev)", () => {
     ).options.server.handlers.GET;
     const sitemapRes = await sitemapHandler();
     const sitemapXml = await sitemapRes.text();
-    expect(sitemapXml).toContain("<loc>https://www.abineshu.dev/</loc>");
-    expect(sitemapXml).toContain("<loc>https://www.abineshu.dev/contact</loc>");
-    expect(sitemapXml).not.toContain("https://abineshu.dev");
+    expect(sitemapXml).toContain("<loc>https://abineshu.dev/</loc>");
+    expect(sitemapXml).toContain("<loc>https://abineshu.dev/contact</loc>");
+    expect(sitemapXml).not.toContain("https://www.abineshu.dev");
 
     const rssHandler = (
       RssRoute as unknown as {
@@ -123,19 +123,19 @@ describe("Canonical domain configuration (www.abineshu.dev)", () => {
     ).options.server.handlers.GET;
     const rssRes = await rssHandler();
     const rssXml = await rssRes.text();
-    expect(rssXml).toContain("<link>https://www.abineshu.dev/blog</link>");
-    expect(rssXml).toContain('href="https://www.abineshu.dev/rss.xml"');
-    expect(rssXml).not.toContain("https://abineshu.dev");
+    expect(rssXml).toContain("<link>https://abineshu.dev/blog</link>");
+    expect(rssXml).toContain('href="https://abineshu.dev/rss.xml"');
+    expect(rssXml).not.toContain("https://www.abineshu.dev");
   });
 
-  test("robots.txt, llms.txt, and vercel.json match https://www.abineshu.dev", () => {
+  test("robots.txt, llms.txt, and vercel.json match https://abineshu.dev", () => {
     const robots = readFileSync(join(process.cwd(), "public/robots.txt"), "utf8");
-    expect(robots).toContain("Sitemap: https://www.abineshu.dev/sitemap.xml");
-    expect(robots).not.toContain("https://abineshu.dev");
+    expect(robots).toContain("Sitemap: https://abineshu.dev/sitemap.xml");
+    expect(robots).not.toContain("https://www.abineshu.dev");
 
     const llms = readFileSync(join(process.cwd(), "public/llms.txt"), "utf8");
-    expect(llms).toContain("https://www.abineshu.dev/");
-    expect(llms).not.toContain("https://abineshu.dev");
+    expect(llms).toContain("https://abineshu.dev/");
+    expect(llms).not.toContain("https://www.abineshu.dev");
 
     const vercelConfig = JSON.parse(readFileSync(join(process.cwd(), "vercel.json"), "utf8")) as {
       redirects: Array<{
@@ -147,8 +147,9 @@ describe("Canonical domain configuration (www.abineshu.dev)", () => {
       r.has.some((h) => h.value === "www.abineshu.dev"),
     );
     expect(wwwRedirect).toBeUndefined();
+    expect(vercelConfig.redirects).toHaveLength(3);
     for (const redirect of vercelConfig.redirects) {
-      expect(redirect.destination).toBe("https://www.abineshu.dev/:path*");
+      expect(redirect.destination).toBe("https://abineshu.dev/:path*");
     }
   });
 });
