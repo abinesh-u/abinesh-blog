@@ -280,7 +280,7 @@ describe("Contact Component - Dynamic DOM & Integration Validation", () => {
 
     expect(titleMeta?.title).toBe("Contact — Abinesh U");
     expect(descMeta?.content).toContain("Get in touch with Abinesh U");
-    expect(canonicalLink?.href).toBe("https://abineshu.dev/contact");
+    expect(canonicalLink?.href).toBe("https://www.abineshu.dev/contact");
   });
 
   test("TC-4.4: Layout shifting prevention during dynamic hover transitions", () => {

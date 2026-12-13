@@ -5,21 +5,10 @@
       "has": [
         {
           "type": "host",
-          "value": "www.abineshu.dev"
-        }
-      ],
-      "destination": "https://abineshu.dev/:path*",
-      "statusCode": 308
-    },
-    {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
           "value": "abinesh.blog"
         }
       ],
-      "destination": "https://abineshu.dev/:path*",
+      "destination": "https://www.abineshu.dev/:path*",
       "statusCode": 308
     },
     {
@@ -30,7 +19,7 @@
           "value": "www.abinesh.blog"
         }
       ],
-      "destination": "https://abineshu.dev/:path*",
+      "destination": "https://www.abineshu.dev/:path*",
       "statusCode": 308
     },
     {
@@ -41,7 +30,7 @@
           "value": "abinesh-blog.vercel.app"
         }
       ],
-      "destination": "https://abineshu.dev/:path*",
+      "destination": "https://www.abineshu.dev/:path*",
       "statusCode": 308
     }
   ]

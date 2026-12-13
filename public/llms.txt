@@ -6,32 +6,32 @@ This website serves as the primary portfolio and technical publication platform 
 
 ## Core Navigation
 
-- [Home](https://abineshu.dev/): Core overview of systems, projects, and latest publications.
-- [About](https://abineshu.dev/about): Detailed professional background, target AI engineering skill stack, and entities.
-- [Systems](https://abineshu.dev/systems): Deep-dives into AI systems architecture, agent runtimes, and memory schemas.
-- [Projects](https://abineshu.dev/projects): Engineering case studies and production code repositories for Hermes, Athena, Aegis, and Sollu.
-- [Blog](https://abineshu.dev/blog): Long-form documentation-style technical notes on agent execution patterns and tradeoffs.
-- [Contact](https://abineshu.dev/contact): Workstation links, communication protocols, and collaboration channels.
+- [Home](https://www.abineshu.dev/): Core overview of systems, projects, and latest publications.
+- [About](https://www.abineshu.dev/about): Detailed professional background, target AI engineering skill stack, and entities.
+- [Systems](https://www.abineshu.dev/systems): Deep-dives into AI systems architecture, agent runtimes, and memory schemas.
+- [Projects](https://www.abineshu.dev/projects): Engineering case studies and production code repositories for Hermes, Athena, Aegis, and Sollu.
+- [Blog](https://www.abineshu.dev/blog): Long-form documentation-style technical notes on agent execution patterns and tradeoffs.
+- [Contact](https://www.abineshu.dev/contact): Workstation links, communication protocols, and collaboration channels.
 
 ## Key Projects
 
-- [Hermes](https://abineshu.dev/projects#hermes): Research & multi-agent orchestrator utilizing LangGraph, FastAPI, Redis, and Qdrant.
-- [Athena](https://abineshu.dev/projects#athena): Knowledge intelligence platform with FastAPI, Qdrant, PostgreSQL, and OpenAI.
-- [Aegis](https://abineshu.dev/projects#aegis): Evaluation & security framework for testing LLM behavior in production environments.
-- [Sollu](https://abineshu.dev/projects#sollu): Voice-note errand agent built with Google ADK, Gemini, Cloud Run, and an MCP execution sandbox.
+- [Hermes](https://www.abineshu.dev/projects#hermes): Research & multi-agent orchestrator utilizing LangGraph, FastAPI, Redis, and Qdrant.
+- [Athena](https://www.abineshu.dev/projects#athena): Knowledge intelligence platform with FastAPI, Qdrant, PostgreSQL, and OpenAI.
+- [Aegis](https://www.abineshu.dev/projects#aegis): Evaluation & security framework for testing LLM behavior in production environments.
+- [Sollu](https://www.abineshu.dev/projects#sollu): Voice-note errand agent built with Google ADK, Gemini, Cloud Run, and an MCP execution sandbox.
 
 ## Core Systems & Frameworks
 
-- [Multi-Agent Orchestration](https://abineshu.dev/systems#orchestration): Patterns for building autonomous agent teams with state recovery.
-- [Agent Memory Architectures](https://abineshu.dev/systems#memory): Implementing persistent recall layers and semantic vector databases.
-- [Model Context Protocol (MCP)](https://abineshu.dev/systems#mcp): Designing secure tool gateways and execution runtimes.
-- [Production Evals](https://abineshu.dev/systems#evals): Standardizing assertion frameworks and metrics for regression testing.
+- [Multi-Agent Orchestration](https://www.abineshu.dev/systems#orchestration): Patterns for building autonomous agent teams with state recovery.
+- [Agent Memory Architectures](https://www.abineshu.dev/systems#memory): Implementing persistent recall layers and semantic vector databases.
+- [Model Context Protocol (MCP)](https://www.abineshu.dev/systems#mcp): Designing secure tool gateways and execution runtimes.
+- [Production Evals](https://www.abineshu.dev/systems#evals): Standardizing assertion frameworks and metrics for regression testing.
 
 ## Published Articles
 
-- [Loop Engineering](https://abineshu.dev/blog/loop-engineering): Designing repeatable agent workflows with bounded handoffs, evidence, state, verification, and terminal states.
-- [Harness Engineering](https://abineshu.dev/blog/harness-engineering): The missing reliability layer in agentic AI systems — deterministic execution boundaries.
-- [The Shape of Agentic Systems](https://abineshu.dev/blog/the-shape-of-agentic-systems): A taxonomy of loops, hierarchies and graphs that work in production.
-- [Memory Is the System](https://abineshu.dev/blog/memory-is-the-system): Working, episodic, semantic and procedural memory in practice.
-- [RAG Is a Retrieval Problem](https://abineshu.dev/blog/rag-is-a-retrieval-problem): Why most RAG systems plateau and the retrieval-side investments that move quality.
-- [Evals as Product Engineering](https://abineshu.dev/blog/evals-as-product-engineering): Treating evaluation as a first-class system with datasets, judges, traces and regressions.
+- [Loop Engineering](https://www.abineshu.dev/blog/loop-engineering): Designing repeatable agent workflows with bounded handoffs, evidence, state, verification, and terminal states.
+- [Harness Engineering](https://www.abineshu.dev/blog/harness-engineering): The missing reliability layer in agentic AI systems — deterministic execution boundaries.
+- [The Shape of Agentic Systems](https://www.abineshu.dev/blog/the-shape-of-agentic-systems): A taxonomy of loops, hierarchies and graphs that work in production.
+- [Memory Is the System](https://www.abineshu.dev/blog/memory-is-the-system): Working, episodic, semantic and procedural memory in practice.
+- [RAG Is a Retrieval Problem](https://www.abineshu.dev/blog/rag-is-a-retrieval-problem): Why most RAG systems plateau and the retrieval-side investments that move quality.
+- [Evals as Product Engineering](https://www.abineshu.dev/blog/evals-as-product-engineering): Treating evaluation as a first-class system with datasets, judges, traces and regressions.
